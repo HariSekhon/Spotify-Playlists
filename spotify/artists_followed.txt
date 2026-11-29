@@ -24,6 +24,7 @@ spotify:artist:266SmBZTt4zRzaKEANWbfQ	Adina Howard
 spotify:artist:07YivsJVCrmhhjzBcBtMGv	Adrian Quesada
 spotify:artist:5s8VWRoP7qFE4SVRaIdStT	Adriana Stone
 spotify:artist:31CtLHmSL7Oa7TPU9YyBEu	Aeroplane
+spotify:artist:3DsHIME9CzyAdyLOnU7yr3	Afro King
 spotify:artist:0iQaClnw8ysyL24QKIeFuT	Afro Queen
 spotify:artist:6yhD1KjhLxIETFF7vIRf8B	Against The Current
 spotify:artist:2PJEagPIxaBugeMjIyKVXF	Aitch
@@ -321,6 +322,7 @@ spotify:artist:3qccez9ByXrGuPDQaJiy6o	Hitomi Tohyama
 spotify:artist:4uqLtSyeb5Y3oAHhnEKflB	Hits 2015
 spotify:artist:2L3geJ3pFSYkXI8RdOFQfj	HolyBrune
 spotify:artist:2mm8LmZDt6T6kSFstG8fd3	Homegrown
+spotify:artist:0tCLIdtLEa1ktAwb8RVee1	Hope Sun
 spotify:artist:0mxrSvxvVBXOZzez3gB0la	Hotel Red
 spotify:artist:0c0nrn7dmEqf6X7m0j5R6a	Housenick
 spotify:artist:2FXC3k01G6Gw61bmprjgqS	Hozier
@@ -759,6 +761,7 @@ spotify:artist:3zUHDboA6NjWEqNF6wEFQg	Tara
 spotify:artist:6I2FXpBNVFZDUTNvYFBrjb	Tara Chinn
 spotify:artist:45dkTj5sMRSjrmBSBeiHym	Tate McRae
 spotify:artist:6TmyW7nE5HAbg23fG7OOGJ	Tay Dizm
+spotify:artist:6VV62AggglF7eu115IunM6	Taye Kora
 spotify:artist:06HL4z0CvFAxyc27GXpf02	Taylor Swift
 spotify:artist:5Cj0xJrG2k8TPOJQ1vdAmZ	Tayna
 spotify:artist:0fGcIStdT1OpFFhOC7Wp36	Teezo Touchdown
