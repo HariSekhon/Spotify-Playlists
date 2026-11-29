@@ -27,7 +27,7 @@ REPO := HariSekhon/Spotify-Playlists
 # looks like git printenv are still called even for an overridden target, even with an overridden dependency
 .PHONY: default
 default:
-	@$(MAKE) updates # dedupe # push
+	@$(MAKE) updates todo # dedupe # push
 
 .PHONY: build
 build: init
@@ -153,6 +153,12 @@ dedupe:
 .PHONY: aggregate
 aggregate:
 	./scripts/aggregate_playlists.sh
+
+.PHONY: todo
+todo: updates
+	while read -r playlist; do
+		./delete_tracks_already_in_playlists.sh "$$playlist"
+	done < private/todo_playlists.txt
 
 .PHONY: pull
 pull:
