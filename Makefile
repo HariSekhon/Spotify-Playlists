@@ -155,9 +155,9 @@ aggregate:
 	./scripts/aggregate_playlists.sh
 
 .PHONY: todo
-todo: updates
-	while read -r playlist; do
-		./delete_tracks_already_in_playlists.sh "$$playlist"
+todo:
+	while read -r playlist; do \
+		./delete_tracks_already_in_playlists.sh "$$playlist"; \
 	done < private/todo_playlists.txt
 
 .PHONY: pull
