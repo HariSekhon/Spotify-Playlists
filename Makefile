@@ -158,7 +158,7 @@ aggregate:
 todo:
 	while read -r playlist; do \
 		./delete_tracks_already_in_playlists.sh "$$playlist"; \
-	done < private/todo_playlists.txt
+	done < <(sed 's/#.*//; /^[[:space:]]*$$/d' private/todo_playlists.txt)
 
 .PHONY: pull
 pull:
