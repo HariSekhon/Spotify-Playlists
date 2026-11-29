@@ -345,6 +345,7 @@ spotify:artist:0ocxWXtgr9tJW60xV5ZufT	Isaiah Falls
 spotify:artist:0RDa8yhJR9LrEj66xOwJQP	Isla Wolfe
 spotify:artist:5yaF4LUw7ON1RmE4O8Q03C	itssvd
 spotify:artist:6Zrp7Qyp1oWwcXRVWlvKfj	Izzy Warner
+spotify:artist:2i6VWRGP6MLsPpKPRTRMkY	J'calm
 spotify:artist:5jPdfoPh4GlyeYexTLfcfT	J. Balvin
 spotify:artist:6l3HvQ5sa6mXTsMTB19rO5	J. Cole
 spotify:artist:1J2VVASYAamtQ3Bt8wGgA6	Ja Rule
