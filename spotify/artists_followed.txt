@@ -301,6 +301,7 @@ spotify:artist:3NCorVsEBFRYAMkhF0gwqR	Goodscandal
 spotify:artist:5905M0XGqGTCLrWK7GT6ZU	Grayson Voltaire
 spotify:artist:4lDBihdpMlOalxy1jkUbPl	Grey
 spotify:artist:7KPQ1gyjGeNrDCySwrXAhI	Grey Zeigler
+spotify:artist:6XyAI3jtlsss5mJjAAJXzE	Grian Chatten
 spotify:artist:053q0ukIDRgzwTr4vNSwab	Grimes
 spotify:artist:4whxX965DKKqYkXmk33b4E	Guano Apes
 spotify:artist:3qm84nBOXUEQ2vnTfUTTFC	Guns N' Roses
@@ -427,6 +428,7 @@ spotify:artist:4zxvC7CRGvggq9EWXOpwAo	Kiesza
 spotify:artist:5PN2aHIvLEM98XIorsPMhE	Kim Carnes
 spotify:artist:2qk9voo8llSGYcZ6xrBzKx	Kings of Leon
 spotify:artist:4HBMToZ4yMR07eiK9IxtjK	Klaypex
+spotify:artist:1ZVACPeq7ccGCoUXwtafUU	KNEECAP
 spotify:artist:2o9hRZ3xI27UQpHT61A4Mm	Kojo Funds
 spotify:artist:3RNrq3jvMZxD9ZyoOZbQOD	Korn
 spotify:artist:5squ8uM6fhMQY71t9xobJC	Kosheen
