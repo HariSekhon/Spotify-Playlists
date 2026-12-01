@@ -54,10 +54,9 @@ process_playlist(){
     playlist_id="$("$bash_tools/spotify/spotify_playlist_name_to_id.sh" "$playlist")"
     timestamp "Discover Backlog Dedupe on playlist '$playlist' id '$playlist_id'"
 
-    # 18m
     time {
 
-        # 9m optimized down to 1m now
+        # using local offline URI + track name comparisons to avoid API calls
         time {
             # Spotify's API gets random errors, so need to retry a couple times,
             # more for huge discover backlog loaded (now 100+ playlists loaded > 10,000 tracks)
@@ -73,19 +72,24 @@ process_playlist(){
         # do dedupe after as it's likely that many tracks will already be removed and doesn't have to deduped
         # this will reduce the possible list of tracks to check later for dedupes
 
-        # 8m
-        time {
-            # this often gets a "500 Internal Server Error" after 1100 track deletions (11 batched calls),
-            # seems like a bug in Spotify's API,
-            # so run more than once to work around the problem
-            # also, will hit "400 Could not remove tracks, please check parameters."
-            # if you delete any tracks from Discover Backlog while this is running it'll throw the track positions off
-            #for _ in {1..6}; do
-                # retries are now done in spotify_api.sh
-                "$bash_tools/spotify/spotify_delete_any_duplicates_in_playlist.sh" "$playlist_id"  # || continue
-            #    break
-            #done
-        }
+        # this will use live API and try to remove the same tracks found above or any others, but it's not worth
+        # redownloading the playlist before re-running this
+
+        # due to improvements in the above local code, we don't need this API call version any more
+        continue
+
+        #time {
+        #    # this often gets a "500 Internal Server Error" after 1100 track deletions (11 batched calls),
+        #    # seems like a bug in Spotify's API,
+        #    # so run more than once to work around the problem
+        #    # also, will hit "400 Could not remove tracks, please check parameters."
+        #    # if you delete any tracks from Discover Backlog while this is running it'll throw the track positions off
+        #    #for _ in {1..6}; do
+        #        # retries are now done in spotify_api.sh
+        #        "$bash_tools/spotify/spotify_delete_any_duplicates_in_playlist.sh" "$playlist_id"  # || continue
+        #    #    break
+        #    #done
+        #}
     }
 
     echo
