@@ -46,7 +46,8 @@ export SPOTIFY_DELETE_IGNORE_IRREGULAR_IDS=1
 
 cd "$srcdir/.."
 
-make pullstash
+# run after updates in Makefile so skip this for speed
+#make pullstash
 
 process_playlist(){
     local playlist="$1"
