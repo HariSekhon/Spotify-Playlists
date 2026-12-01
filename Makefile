@@ -146,8 +146,8 @@ discover:
 
 .PHONY: dedupe
 dedupe:
-	./scripts/dedupe_blacklist_uris.sh
 	./scripts/discover_backlog_dedupe.sh
+	./scripts/dedupe_blacklist_uris.sh
 	@#"$(BASH_TOOLS)/spotify/spotify_delete_duplicate_tracks_in_playlists.sh" "My Shazam Tracks"
 
 .PHONY: aggregate
