@@ -146,6 +146,7 @@ discover:
 
 .PHONY: dedupe
 dedupe:
+	@echo
 	./scripts/discover_backlog_dedupe.sh
 	@#
 	@# hardly any dups to bother doing this on a regular basis, save the 28 seconds and terminal output distracting me
