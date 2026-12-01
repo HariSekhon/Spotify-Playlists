@@ -46,7 +46,7 @@ export SPOTIFY_DELETE_IGNORE_IRREGULAR_IDS=1
 
 cd "$srcdir/.."
 
-# run after updates in Makefile so skip this for speed
+# run after updates in ../Makefile so skip this for speed
 #make pullstash
 
 process_playlist(){
@@ -58,6 +58,9 @@ process_playlist(){
     time {
 
         # using local offline URI + track name comparisons to avoid API calls
+        # the trade off of this is that re-running this without running an intervening download will try to
+        # re-delete the same tracks but that is done by URI so it's a noop and idempotently safe
+        # in normal operation this is called in ../Makefile after updates anyway
         time {
             # Spotify's API gets random errors, so need to retry a couple times,
             # more for huge discover backlog loaded (now 100+ playlists loaded > 10,000 tracks)
