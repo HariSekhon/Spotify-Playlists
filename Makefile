@@ -73,7 +73,10 @@ backup: lazy-init
 	./backup_private.sh && \
 	echo && \
 	./scripts/update_playlist_names.sh && \
-	echo "Public + Private backups completed in $$SECONDS seconds"
+	echo "Public + Private backups completed in $$SECONDS seconds" && \
+	if [ "`uname -s`" = Darwin ]; then \
+		$(BASH_TOOLS)/applescript/macnotify.sh "Completed - Check Commits" "Spotify Backup" "`date`" ; \
+	fi; \
 
 .PHONY: backups
 backups: backup
