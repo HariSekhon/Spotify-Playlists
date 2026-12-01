@@ -55,6 +55,7 @@ process_playlist(){
     playlist_id="$("$bash_tools/spotify/spotify_playlist_name_to_id.sh" "$playlist")"
     timestamp "Discover Backlog Dedupe on playlist '$playlist' id '$playlist_id'"
 
+    # massively improved these speeds by replacing with offline comparisons to bypass API lookups
     #time {
 
         # using local offline URI + track name comparisons to avoid API calls
