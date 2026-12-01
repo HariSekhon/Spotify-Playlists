@@ -55,13 +55,13 @@ process_playlist(){
     playlist_id="$("$bash_tools/spotify/spotify_playlist_name_to_id.sh" "$playlist")"
     timestamp "Discover Backlog Dedupe on playlist '$playlist' id '$playlist_id'"
 
-    time {
+    #time {
 
         # using local offline URI + track name comparisons to avoid API calls
         # the trade off of this is that re-running this without running an intervening download will try to
         # re-delete the same tracks but that is done by URI so it's a noop and idempotently safe
         # in normal operation this is called in ../Makefile after updates anyway
-        time {
+        #time {
             # Spotify's API gets random errors, so need to retry a couple times,
             # more for huge discover backlog loaded (now 100+ playlists loaded > 10,000 tracks)
             #for _ in {1..6}; do
@@ -69,9 +69,7 @@ process_playlist(){
                 "$srcdir/../delete_tracks_already_in_playlists.sh" "$playlist_id"  # || continue
             #    break
             #done
-        }
-
-        echo
+        #}
 
         # do dedupe after as it's likely that many tracks will already be removed and doesn't have to deduped
         # this will reduce the possible list of tracks to check later for dedupes
@@ -82,6 +80,7 @@ process_playlist(){
         # due to improvements in the above local code, we don't need this API call version any more
         #return
 
+        #echo
         #time {
         #    # this often gets a "500 Internal Server Error" after 1100 track deletions (11 batched calls),
         #    # seems like a bug in Spotify's API,
@@ -94,7 +93,7 @@ process_playlist(){
         #    #    break
         #    #done
         #}
-    }
+    #}
 
     echo
     echo
