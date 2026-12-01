@@ -139,6 +139,7 @@ spotify:artist:7GlBOeep6PqTfFi59PTUUN	Chappell Roan
 spotify:artist:5rIhaCHkbFVvLJpKHWwOJD	Charles & Eddie
 spotify:artist:25uiPmTg16RbhZWAqwLBy5	Charli xcx
 spotify:artist:6VuMaDnrHyPL1p4EHjYLi7	Charlie Puth
+spotify:artist:2cAXhrWAztXGwk6r15ibW2	Charlotte Sands
 spotify:artist:396LMqgxvfslkBgpcKUfoD	Charts Hits
 spotify:artist:0wITrkFMQUfzpovir4c0BO	Charts Hits 2015
 spotify:artist:3jNkaOXasoc7RsxdchvEVq	Chase & Status
