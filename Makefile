@@ -154,12 +154,6 @@ dedupe:
 aggregate:
 	./scripts/aggregate_playlists.sh
 
-.PHONY: todo
-todo:
-	while read -r playlist; do \
-		./delete_tracks_already_in_playlists.sh "$$playlist"; \
-	done < <(sed 's/#.*//; /^[[:space:]]*$$/d' private/todo_playlists.txt)
-
 .PHONY: pull
 pull:
 	git pull --no-edit && \
