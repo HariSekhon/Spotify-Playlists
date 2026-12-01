@@ -52,6 +52,7 @@ process_playlist(){
     local playlist="$1"
     local playlist_id
     playlist_id="$("$bash_tools/spotify/spotify_playlist_name_to_id.sh" "$playlist")"
+    timestamp "Discover Backlog Dedupe on playlist '$playlist' id '$playlist_id'"
 
     # 18m
     time {
