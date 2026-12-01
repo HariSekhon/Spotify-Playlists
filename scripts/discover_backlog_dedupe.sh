@@ -80,7 +80,7 @@ process_playlist(){
         # redownloading the playlist before re-running this
 
         # due to improvements in the above local code, we don't need this API call version any more
-        continue
+        return
 
         #time {
         #    # this often gets a "500 Internal Server Error" after 1100 track deletions (11 batched calls),
