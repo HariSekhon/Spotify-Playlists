@@ -88,6 +88,8 @@ process_playlist(){
         }
     }
 
+    echo
+    echo
 }
 
 while read -r playlist; do
