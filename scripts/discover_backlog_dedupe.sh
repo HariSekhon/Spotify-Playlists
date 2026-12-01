@@ -57,7 +57,7 @@ process_playlist(){
     # 18m
     time {
 
-        # 9m
+        # 9m optimized down to 1m now
         time {
             # Spotify's API gets random errors, so need to retry a couple times,
             # more for huge discover backlog loaded (now 100+ playlists loaded > 10,000 tracks)
