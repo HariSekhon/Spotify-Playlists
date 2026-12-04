@@ -549,6 +549,7 @@ spotify:artist:1a35bs8Zs05TNQ1tnfeHFV	Michelle Ray
 spotify:artist:52G6EB7xvVYA8IzF1T335g	Micky James
 spotify:artist:360IAlyVv4PCEVjgyMZrxK	Miguel
 spotify:artist:0h3YCmvRJ2jqt4jFiR6nGL	MIIA
+spotify:artist:0NWbwDZY1VkRqFafuQm6wk	Mike WiLL Made-It
 spotify:artist:5YGY8feqx7naU7z4HrwZM6	Miley Cyrus
 spotify:artist:5vYmBw71RC0kABACDCq4Zi	Minako Yoshida
 spotify:artist:5DwnPlijNCMYMFh40sQ4vX	Mindme
