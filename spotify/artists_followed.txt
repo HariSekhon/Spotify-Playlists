@@ -70,6 +70,7 @@ spotify:artist:5ndkK3dpZLKtBklKjxNQwT	B.o.B
 spotify:artist:51d3rUlLuMh7EW09aMe7yj	B2K
 spotify:artist:4q3ewBCX7sLwd24euuV69X	Bad Bunny
 spotify:artist:0g7YfJuAQnXWMiFny5elRH	Baeza
+spotify:artist:5vbgY6zVUKz1haJv618QvC	Ballpoint
 spotify:artist:2xe8IXgCTpwHE3eA9hTs4n	BANKS
 spotify:artist:42t4hWS8aGwWNQhutNCl9c	Banned Vinyl
 spotify:artist:4R1DvJpsy6HtkFZw30JXwN	BartiZ
