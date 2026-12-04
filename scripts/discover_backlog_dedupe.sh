@@ -81,7 +81,7 @@ process_playlist(){
         # due to improvements in the above local code, we don't need this API call version any more
         #return
 
-        #echo
+        echo
         #time {
         #    # this often gets a "500 Internal Server Error" after 1100 track deletions (11 batched calls),
         #    # seems like a bug in Spotify's API,
@@ -90,7 +90,7 @@ process_playlist(){
         #    # if you delete any tracks from Discover Backlog while this is running it'll throw the track positions off
         #    #for _ in {1..6}; do
         #        # retries are now done in spotify_api.sh
-        #        "$bash_tools/spotify/spotify_delete_any_duplicates_in_playlist.sh" "$playlist_id"  # || continue
+                "$bash_tools/spotify/spotify_delete_any_duplicates_in_playlist.sh" "$playlist_id"  # || continue
         #    #    break
         #    #done
         #}
