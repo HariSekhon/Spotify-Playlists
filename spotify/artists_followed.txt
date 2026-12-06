@@ -61,6 +61,7 @@ spotify:artist:3r1Md7Hk5iqtpyEoGo8032	ARTEM SHILOVETS
 spotify:artist:5rkVyNGXEgeUqKkB5ccK83	Ashanti
 spotify:artist:2kqVmaPdvLEcfaT9oibK27	Athena Cage
 spotify:artist:1WgXqy2Dd70QQOU7Ay074N	AURORA
+spotify:artist:6OB7PzOSbC30b8E5uGjRBo	Aurora Olivas
 spotify:artist:4npEfmQ6YuiwW1GpUmaq3F	Ava Max
 spotify:artist:1vCWHaC5f2uS3yhpwWbIA6	Avicii
 spotify:artist:3wqXEaKNNxxYqwoZXdU6D0	Aviian
@@ -396,6 +397,7 @@ spotify:artist:0ZED1XzwlLHW4ZaG4lOT6m	Julia Michaels
 spotify:artist:4gZRt9wlRx1IsxT9glJdrc	Julia Stone
 spotify:artist:1rAv1GhTQ2rmG94p9lU3rB	Julian Casablancas
 spotify:artist:4mkfNaTVdp9R9S8tOHDsF4	Julian De Vizio
+spotify:artist:2Tg0aF5cbZktYFzgR1iAKv	Julie Bergan
 spotify:artist:6HaGTQPmzraVmaVxvz6EUc	Jung Kook
 spotify:artist:59oA5WbbQvomJz2BuRG071	Jungle
 spotify:artist:1uNFoZAHBGtllmzznpCI3s	Justin Bieber
@@ -496,6 +498,7 @@ spotify:artist:1MIVXf74SZHmTIp4V4paH4	Mabel
 spotify:artist:4pb4rqWSoGUgxm63xmJ8xc	Madeon
 spotify:artist:0NxhAEPOSeCg6vypFr7yjU	Madilyn Bailey
 spotify:artist:2kRfqPViCqYdSGhYSM9R0Q	Madison Beer
+spotify:artist:6tbjWDEIzxoDsBA1FuhfPW	Madonna
 spotify:artist:1BEUkE2CSUgHTLSBMZdnFB	Mae Muller
 spotify:artist:0uGk2czvcpWQA383Im6ajf	Maggie Lindemann
 spotify:artist:4NZvixzsSefsNiIqXn0NDe	Maggie Rogers
@@ -658,6 +661,7 @@ spotify:artist:5KKpBU5eC2tJDzf0wmlRp2	RAYE
 spotify:artist:5JU3HFTSd9pnk4esi3sXd2	Rebel Rae
 spotify:artist:0L8ExT028jH3ddEcZwqJJ5	Red Hot Chili Peppers
 spotify:artist:1z4g3DjTBBZKhvAroFlhOM	Red Velvet
+spotify:artist:7LaEPzqOfzvbRCBTpzRkQv	Reed Wonder
 spotify:artist:0Zd3Ua99fRCb3JSu0VDUgp	rem.y
 spotify:artist:06YQ6XwCdPUn8rAXV70gge	Republica
 spotify:artist:4OXcNLkUpz9NtuGSL2yED4	Ria Ritchie
