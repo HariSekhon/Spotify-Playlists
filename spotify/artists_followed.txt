@@ -1,3 +1,6 @@
+spotify:artist:2jFyaaQp6323thW7lte56E	Нискуба
+spotify:artist:7c3gAe6FoeRhv2IDDWGSzj	Борищук
+spotify:artist:4MAin6oKi13n1jErkgme97	ダヴィド・ゲリンガス(チェロ)
 spotify:artist:6Ff53KvcvAj5U7Z1vojB5o	*NSYNC
 spotify:artist:2MDj296KJIfgWDNBtHzeFi	11:11 Music Group
 spotify:artist:17lzZA2AlOHwCwFALHttmp	2 Chainz
@@ -266,6 +269,7 @@ spotify:artist:6Vh6UDWfu9PUSXSzAaB3CW	Example
 spotify:artist:6Q6wl4T5osps79OPDuLjNJ	Extreme Music
 spotify:artist:0YWxKQj2Go9CGHCp77UOyy	Fabolous
 spotify:artist:6GbCJZrI318Ybm8mY36Of5	Faith No More
+spotify:artist:5T4UKHhr4HGIC0VzdZQtAE	Faithless
 spotify:artist:698hF4vcwHwPy8ltmXermq	Far East Movement
 spotify:artist:2Du67wvPTzzJ2LcmiHEOHK	Feather
 spotify:artist:64sQvVYt9ZAVtGpjbrrHBa	Felicitas
@@ -349,9 +353,9 @@ spotify:artist:0ocxWXtgr9tJW60xV5ZufT	Isaiah Falls
 spotify:artist:0RDa8yhJR9LrEj66xOwJQP	Isla Wolfe
 spotify:artist:5yaF4LUw7ON1RmE4O8Q03C	itssvd
 spotify:artist:6Zrp7Qyp1oWwcXRVWlvKfj	Izzy Warner
-spotify:artist:2i6VWRGP6MLsPpKPRTRMkY	J'calm
 spotify:artist:5jPdfoPh4GlyeYexTLfcfT	J. Balvin
 spotify:artist:6l3HvQ5sa6mXTsMTB19rO5	J. Cole
+spotify:artist:2i6VWRGP6MLsPpKPRTRMkY	J'calm
 spotify:artist:1J2VVASYAamtQ3Bt8wGgA6	Ja Rule
 spotify:artist:0wVKXWiOMLfqmFCdCPR7Ar	Jackie Chan
 spotify:artist:0qLNsNKm8bQcMoRFkR8Hmh	James
@@ -366,8 +370,8 @@ spotify:artist:3FfvYsEGaIb52QPXhg4DcH	Jason Aldean
 spotify:artist:07YZf4WDAMNwqr4jfgOZ8y	Jason Derulo
 spotify:artist:3riUFdYw5IUplJ91qdoybe	Jason Tarver
 spotify:artist:4Q6nIcaBED8qUel8bBx6Cr	Jax Jones
-spotify:artist:593TG88zhlcUxEYmhMYeIG	Jazzystics
 spotify:artist:3nFkdlSjzX9mRTtwJOzDYB	JAŸ-Z
+spotify:artist:593TG88zhlcUxEYmhMYeIG	Jazzystics
 spotify:artist:4yBK75WVCQXej1p04GWqxH	Jeezy
 spotify:artist:3QedSyA176gQkxfgUV4wCa	Jelena Rozga
 spotify:artist:2DlGxzQSjYe5N6G9nkYghR	Jennifer Lopez
@@ -619,8 +623,8 @@ spotify:artist:2yyaNPcdxZcn4iutCcLMaC	Orso
 spotify:artist:4PR77KtW5drJXCsqcyfuzJ	OSTON
 spotify:artist:1Yq11FlV5GeYdKzHutWv3X	outset island
 spotify:artist:6WjX4pepHwXa85B9KMk0PY	P Money
-spotify:artist:1KCSPY1glIKqW2TotWuXOR	P!nk
 spotify:artist:42IUN9kTPdUdI1kre6L7Wk	P-Square
+spotify:artist:1KCSPY1glIKqW2TotWuXOR	P!nk
 spotify:artist:2nxv5w3WmZvpfg3VAhAfxY	PACANI
 spotify:artist:6K3xqGQiS7BLYG6llkAF24	Paige Cavell
 spotify:artist:0wOej91SVqB1zcYkW6xUtA	Pale Waves
@@ -761,10 +765,10 @@ spotify:artist:6C4cWzfNlyH0l5xTQPLQa6	Supertaste
 spotify:artist:0JWF48tL7EhP7GDPoLh05q	Susanna Lopez
 spotify:artist:1h6Cn3P4NGzXbaXidqURXs	Swedish House Mafia
 spotify:artist:57VgMJ0yUybcQIppZESbw2	SWIM
-spotify:artist:5MiPgWTGNMQXaSx00kV5iW	T'art
 spotify:artist:5p0SkCjy1OmhoXPSM5dvW2	T-Man
 spotify:artist:3aQeKQSyrW4qWr35idm0cy	T-Pain
 spotify:artist:4OBJLual30L7gRl5UkeRcT	T.I.
+spotify:artist:5MiPgWTGNMQXaSx00kV5iW	T'art
 spotify:artist:0sdko0iUd9nBW0qnw2uGOR	Tainy
 spotify:artist:5INjqkS1o8h1imAzPqGZBb	Tame Impala
 spotify:artist:3zUHDboA6NjWEqNF6wEFQg	Tara
@@ -887,6 +891,7 @@ spotify:artist:1WtZtRgf50wZv8Msqy5h8a	Young Empress
 spotify:artist:4tPyCwWrsvZ8OKYl7QRavL	Yumi Zouma
 spotify:artist:6Ad91Jof8Niiw0lGLLi3NW	YUNGBLUD
 spotify:artist:2P1h10tRBVlC2lVUqhl6wm	Yves Larock
+spotify:artist:0QR764k0D36npmTMWx5bft	Żabson
 spotify:artist:30gojhXynjLSWe1kHNUZ1Q	zandros
 spotify:artist:1Xylc3o4UrD53lo9CvFvVg	Zara Larsson
 spotify:artist:7LIy7KinYq7a83dUH6kvxT	Zayde Wølf
@@ -895,7 +900,3 @@ spotify:artist:517iCrN4Tsr4s6JhwPprKG	Zel Mari
 spotify:artist:100sLnojEpcadRx4edEBA6	Zella Day
 spotify:artist:6mDl7lQiLxT0iQ8LYhAlWy	Zerb
 spotify:artist:3dWyWwLvZWsWtXZHhmAiFL	Zoë Johnston
-spotify:artist:0QR764k0D36npmTMWx5bft	Żabson
-spotify:artist:7c3gAe6FoeRhv2IDDWGSzj	Борищук
-spotify:artist:2jFyaaQp6323thW7lte56E	Нискуба
-spotify:artist:4MAin6oKi13n1jErkgme97	ダヴィド・ゲリンガス(チェロ)
