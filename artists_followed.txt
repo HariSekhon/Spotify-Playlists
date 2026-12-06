@@ -1,3 +1,6 @@
+Нискуба
+Борищук
+ダヴィド・ゲリンガス(チェロ)
 *NSYNC
 11:11 Music Group
 2 Chainz
@@ -266,6 +269,7 @@ Example
 Extreme Music
 Fabolous
 Faith No More
+Faithless
 Far East Movement
 Feather
 Felicitas
@@ -349,9 +353,9 @@ Isaiah Falls
 Isla Wolfe
 itssvd
 Izzy Warner
-J'calm
 J. Balvin
 J. Cole
+J'calm
 Ja Rule
 Jackie Chan
 James
@@ -366,8 +370,8 @@ Jason Aldean
 Jason Derulo
 Jason Tarver
 Jax Jones
-Jazzystics
 JAŸ-Z
+Jazzystics
 Jeezy
 Jelena Rozga
 Jennifer Lopez
@@ -619,8 +623,8 @@ Orso
 OSTON
 outset island
 P Money
-P!nk
 P-Square
+P!nk
 PACANI
 Paige Cavell
 Pale Waves
@@ -761,10 +765,10 @@ Supertaste
 Susanna Lopez
 Swedish House Mafia
 SWIM
-T'art
 T-Man
 T-Pain
 T.I.
+T'art
 Tainy
 Tame Impala
 Tara
@@ -887,6 +891,7 @@ Young Empress
 Yumi Zouma
 YUNGBLUD
 Yves Larock
+Żabson
 zandros
 Zara Larsson
 Zayde Wølf
@@ -895,7 +900,3 @@ Zel Mari
 Zella Day
 Zerb
 Zoë Johnston
-Żabson
-Борищук
-Нискуба
-ダヴィド・ゲリンガス(チェロ)
