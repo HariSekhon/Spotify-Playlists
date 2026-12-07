@@ -41,6 +41,7 @@ spotify:artist:3dFqyBhsezU3bAXdcZZbtP	Alex Condliffe
 spotify:artist:0fTSzq9jAh4c36UVb4V7CB	Alex Warren
 spotify:artist:2tbvDi9eXf9XXp06LupkED	Alice Deejay
 spotify:artist:64tNsm6TnZe2zpcMVMOoHL	Alice In Chains
+spotify:artist:6tZEMBPWeYyxYIKEubuJD3	Alice Nordstrom
 spotify:artist:3DiDSECUqqY1AuBP8qtaIa	Alicia Keys
 spotify:artist:11gWrKZMBsGQWmobv3oNfW	Alison Wonderland
 spotify:artist:2dsuoOdH05Dx4GxAoYscpT	All We Are
