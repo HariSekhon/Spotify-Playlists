@@ -497,6 +497,7 @@ spotify:artist:19y5MFBH7gohEdGwKM7QsP	Luther Vandross
 spotify:artist:20cmhoGvN0eyzhmsHJH1Mg	Luude
 spotify:artist:0V2oXYR7DtrZAEFeILRW2r	Lvbel C5
 spotify:artist:4MVyzYMgTwdP7Z49wAZHx0	Lynyrd Skynyrd
+spotify:artist:0XZuiuoZkCu26CRkSHKhwA	M.I.R.K
 spotify:artist:1BH45DVSTeGBvcYXNCd67g	M.O.P.
 spotify:artist:63MQldklfxkjYDoUE4Tppz	M83
 spotify:artist:1MIVXf74SZHmTIp4V4paH4	Mabel
