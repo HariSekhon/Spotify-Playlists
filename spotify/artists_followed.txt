@@ -10,6 +10,7 @@ spotify:artist:1ZwdS5xdxEREPySFridCfh	2Pac
 spotify:artist:0FWzNDaEu9jdgcYTbcOa4F	3OH!3
 spotify:artist:5Rl15oVamLq7FbSb0NNBNy	5 Seconds of Summer
 spotify:artist:3q7HBObVc0L8jNeTe5Gofh	50 Cent
+spotify:artist:4IVAbR2w4JJNJDDRFP3E83	6LACK
 spotify:artist:31W5EY0aAly4Qieq6OFu6I	A Boogie Wit da Hoodie
 spotify:artist:4DFhHyjvGYa9wxdHUjtDkc	A Perfect Circle
 spotify:artist:7hOGhpa8RMSuDOWntGIAJt	A R I Z O N A
@@ -174,6 +175,7 @@ spotify:artist:2IPvFiMwrpPEruJNAldRWz	Cover Sauce
 spotify:artist:526q7RxT5KA1VGeQ5GMSHO	Craig Armstrong
 spotify:artist:2uSVRVjYZ0PlJPdFHnBETu	creamy
 spotify:artist:43sZBwHjahUvgbx1WNIkIz	Creed
+spotify:artist:6iwYn8mBLB97HM21KSHsMa	Crewkerne Gazette
 spotify:artist:6oZhc4ONSAMn6RYg6o6VWL	Crystal F
 spotify:artist:4xfigyFOZnW8YfZiOVMYwI	Curtis Stigers & The Forest Rangers
 spotify:artist:0AVoyEEWwMPhMIiBujqkQP	CVCHE
@@ -676,6 +678,7 @@ spotify:artist:0gxyHStUsqpMadRV0Di1Qt	Rick Astley
 spotify:artist:1sBkRIssrMs1AbVkOJbc7a	Rick Ross
 spotify:artist:5pKCCKE2ajJHZ9KAiaK11H	Rihanna
 spotify:artist:2KEqzdPS7M5YwGmiuPTdr5	Rina Sawayama
+spotify:artist:3RP50pmG8Wz1mhNCidQj68	RITUAL
 spotify:artist:4NkLjsRsFnuPu9B4zqzBqq	Robbie Nevil
 spotify:artist:2YVF0Ou5zIc4mpgtLIlGN0	Robert Miles
 spotify:artist:6FPDULwgllPquFdqdzj5gi	Robin Hustin
@@ -888,6 +891,7 @@ spotify:artist:7aBzpmFXB4WWpPl2F7RjBe	Wyclef Jean
 spotify:artist:3NPpFNZtSTHheNBaWC82rB	X Ambassadors
 spotify:artist:5v7KC5X518LuRaFWX3wPK8	XOXO
 spotify:artist:57anmI1X2hXWPrNagFdzZr	YACHT
+spotify:artist:2RqrWplViWHSGLzlhmDcbt	Yaeji
 spotify:artist:5Dyfxq0ZrFjjeFBdSNxDbo	YOTTO
 spotify:artist:1WtZtRgf50wZv8Msqy5h8a	Young Empress
 spotify:artist:4tPyCwWrsvZ8OKYl7QRavL	Yumi Zouma
