@@ -138,6 +138,7 @@ spotify:artist:0NPwkUJRrRiWYdHpLXBkxg	Cappella
 spotify:artist:4jPA6KrvGWwAnWwCAo3gk8	Cara Melín
 spotify:artist:4kYSro6naA4h99UJvo89HB	Cardi B
 spotify:artist:3mPc8WGusz2XF3Tvs3AKCR	Carlie Hanson
+spotify:artist:0Wj6u7zMY2dOLkJGz62bEp	Carlprit
 spotify:artist:3zzOs4npAwsNSmwFYDzdHx	Carpetman
 spotify:artist:46QdfOq1JZVW4TPyBIESAx	Cavendish Music
 spotify:artist:5H4yInM5zmHqpKIoMNAx4r	Central Cee
