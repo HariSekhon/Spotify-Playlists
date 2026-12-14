@@ -62,21 +62,28 @@ backup: lazy-init
 	@# don't pre-load one long-lived token because it times out after 1 hour before all playlists are downloaded now
 	@# allow scripts to generate new tokens
 	#export SPOTIFY_ACCESS_TOKEN="$$(SPOTIFY_PRIVATE=1 ./bash-tools/spotify/spotify_api_token.sh)"
-	@$(BASH_TOOLS)/checks/check_internet.sh && \
+	@$(BASH_TOOLS)/checks/check_internet.sh
 	if [ "`uname -s`" = Darwin ]; then \
 		$(BASH_TOOLS)/applescript/macnotify.sh Running "Spotify Backup" "`date`" ; \
-	fi; \
-	./backup.sh && \
-	echo && \
-	echo && \
-	echo && \
-	./backup_private.sh && \
-	echo && \
-	./scripts/update_playlist_names.sh && \
-	echo "Public + Private backups completed in $$SECONDS seconds" && \
+	fi
+	./backup.sh
+	@echo
+	@echo
+	./backup_private.sh
+	@echo
+	./scripts/update_playlist_names.sh
+	@echo "Public + Private backups completed in $$SECONDS seconds"
+	@echo
+	yes | ./scripts/like_all_tracks_in_playlists.sh
+	@echo
+	@echo "Re-downloading Liked Songs"
+	@echo
+	"$(BASH_TOOLS)/spotify/spotify_backup_playlist.sh" liked
+	@echo
+	@echo
 	if [ "`uname -s`" = Darwin ]; then \
 		$(BASH_TOOLS)/applescript/macnotify.sh "Completed - Check Commits" "Spotify Backup" "`date`" ; \
-	fi; \
+	fi
 
 .PHONY: backups
 backups: backup
@@ -113,14 +120,10 @@ updates: # backup commit
 	@# waits for internet to become fully available checking IP Routing, DNS and Connectivity
 	$(MAKE) backup
 	@echo
-	@echo
 	@# needs redesign now there are two Pop Mega-Mix parent playlists
 	@#$(MAKE) aggregate
 	@echo
-	@echo
 	$(MAKE) commit
-	@echo
-	yes | ./scripts/like_all_tracks_in_playlists.sh
 
 .PHONY: update
 update: updates
