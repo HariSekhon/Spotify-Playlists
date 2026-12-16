@@ -88,6 +88,7 @@ Beats By AI
 Bebe Rexha
 Beck Goldsmith
 Becky G
+Becky Hill
 Becky Shaheen
 Beéle
 Bellestar
@@ -127,6 +128,7 @@ Britt
 Bruno Mars
 Bryan Adams
 Burna Boy
+BURNS
 BURY
 Bush
 Busta Rhymes
@@ -165,6 +167,7 @@ Chris Webby
 Christian French
 Christina Aguilera
 Chromeo
+Clementine Douglas
 CLOSR
 Cold Kingdom
 Coldplay
@@ -414,6 +417,7 @@ Justin Timberlake
 K.I.Z
 Kanye West
 Kara Marni
+Kareen Lomax
 Karen Harding
 Karim Naas
 KAROL G
@@ -567,6 +571,7 @@ Minako Yoshida
 Mindme
 Minelli
 Missy Elliott
+MK
 Mo Beats
 Moby
 Modestep
@@ -653,6 +658,7 @@ Pitbull
 Placebo
 Planet Funk
 PLÜM
+Poppy Baskcomb
 Power Glove
 Professor Green
 Prong Praison
@@ -665,6 +671,7 @@ R.A.E
 Rage Against The Machine
 Raleigh Ritchie
 Raphael Lake
+Raphaella
 Rationale
 RAYE
 Rebel Rae
@@ -749,6 +756,7 @@ Sofiya Nzau
 Soft Lit
 Soleil
 Somna
+Sonny Fodera
 Sophie Gold
 Soulja Boy
 Sound Quelle
@@ -784,6 +792,7 @@ Tay Dizm
 Taye Kora
 Taylor Swift
 Tayna
+Teddy Swims
 Teezo Touchdown
 Tensnake
 Tep Piseth
@@ -846,12 +855,14 @@ Tommee Profitt
 TOMORROW X TOGETHER
 Topic
 Tove Lo
+Trackie Chan
 Trap King
 Travie McCoy
 Travis Barker
 Trevor Something
 Trey Songz
 Trisha Paytas
+Tristan Henry
 Tritonal
 Trooper Da Don
 Troye Sivan
