@@ -88,6 +88,7 @@ spotify:artist:2VL0G8nTevMkOCc1cPWu5i	Beats By AI
 spotify:artist:64M6ah0SkkRsnPGtGiRAbb	Bebe Rexha
 spotify:artist:5dmaew3NRaF4GljrhB0VOc	Beck Goldsmith
 spotify:artist:4obzFoKoKRHIphyHzJ35G3	Becky G
+spotify:artist:4EPJlUEBy49EX1wuFOvtjK	Becky Hill
 spotify:artist:5an4oj0S5bqONhXPpK4Myu	Becky Shaheen
 spotify:artist:7a0XAaPaK2aDSqa8p3QnC7	Beéle
 spotify:artist:004F88I7EWH54o9jNfUbEn	Bellestar
@@ -127,6 +128,7 @@ spotify:artist:6C0GDQqkaIX35GF3rTV1U1	Britt
 spotify:artist:0du5cEVh5yTK9QJze8zA0C	Bruno Mars
 spotify:artist:3Z02hBLubJxuFJfhacLSDc	Bryan Adams
 spotify:artist:3wcj11K77LjEY1PkEazffa	Burna Boy
+spotify:artist:5eKqhPrKad0J9xGAtq3rW7	BURNS
 spotify:artist:56tAdT5WT6Mi288cBRDjnt	BURY
 spotify:artist:78SHxLdtysAXgywQ4vE0Oa	Bush
 spotify:artist:1YfEcTuGvBQ8xSD1f53UnK	Busta Rhymes
@@ -165,6 +167,7 @@ spotify:artist:3IstlZaHyUP9SONpulb4SM	Chris Webby
 spotify:artist:7naAJDAh7AZnf18YYfQruM	Christian French
 spotify:artist:1l7ZsJRRS8wlW3WfJfPfNS	Christina Aguilera
 spotify:artist:2mV8aJphiSHYJf43DxL7Gt	Chromeo
+spotify:artist:4DWuml4Jf6K81b5rAPwMb6	Clementine Douglas
 spotify:artist:1QIjx8SUfvxycTLJGoxww3	CLOSR
 spotify:artist:2xCNGjnt3szUnV29cCtrWD	Cold Kingdom
 spotify:artist:4gzpq5DPGxSnKTe4SA8HAU	Coldplay
@@ -414,6 +417,7 @@ spotify:artist:31TPClRtHm23RisEBtV3X7	Justin Timberlake
 spotify:artist:0bMt8SJlp0gFRUufzifS05	K.I.Z
 spotify:artist:5K4W6rqBFWDnAN6FQUkS6x	Kanye West
 spotify:artist:2lfOu2DjnvR4Xpolt3OPfv	Kara Marni
+spotify:artist:0Fb9qTWnjsB90xH3zWr4oa	Kareen Lomax
 spotify:artist:1QOHbhVRpDoNtRkz79si6b	Karen Harding
 spotify:artist:0CtbEQRf5QgHb89JgCl95n	Karim Naas
 spotify:artist:790FomKkXshlbRYZFtlgla	KAROL G
@@ -567,6 +571,7 @@ spotify:artist:5vYmBw71RC0kABACDCq4Zi	Minako Yoshida
 spotify:artist:5DwnPlijNCMYMFh40sQ4vX	Mindme
 spotify:artist:5T0j6On1EthT2QVNXh8vqc	Minelli
 spotify:artist:2wIVse2owClT7go1WT98tk	Missy Elliott
+spotify:artist:1yqxFtPHKcGcv6SXZNdyT9	MK
 spotify:artist:2Hil1oktsE7Wic4X5cBGK3	Mo Beats
 spotify:artist:3OsRAKCvk37zwYcnzRf5XF	Moby
 spotify:artist:5zYJziKktyqWwmoAWXrShP	Modestep
@@ -653,6 +658,7 @@ spotify:artist:0TnOYISbd1XYRBk9myaseg	Pitbull
 spotify:artist:6RZUqkomCmb8zCRqc9eznB	Placebo
 spotify:artist:4c4Ce4N4vJOs3Tzee020S4	Planet Funk
 spotify:artist:4NTnwCK3RqTBH7TFIQrkfL	PLÜM
+spotify:artist:4STmXOXUF3UieHU46NWLVt	Poppy Baskcomb
 spotify:artist:0dalJaAT80lKfkZsC86lnW	Power Glove
 spotify:artist:0oJM3iJjMdzgsd4z5VHQvw	Professor Green
 spotify:artist:3xX9AovnIocwhUP0Npwxyy	Prong Praison
@@ -665,6 +671,7 @@ spotify:artist:1z3xC9ml81L5vugg78Eegq	R.A.E
 spotify:artist:2d0hyoQ5ynDBnkvAbJKORj	Rage Against The Machine
 spotify:artist:0IB0VjX9NSrGX6PjCXGVcq	Raleigh Ritchie
 spotify:artist:1jHQI26XkjY8BHwvDnh9Jw	Raphael Lake
+spotify:artist:3rJPS8fYBokXpYw1mS9wr0	Raphaella
 spotify:artist:2IQDM5URYGYfSMmwhTCmyy	Rationale
 spotify:artist:5KKpBU5eC2tJDzf0wmlRp2	RAYE
 spotify:artist:5JU3HFTSd9pnk4esi3sXd2	Rebel Rae
@@ -749,6 +756,7 @@ spotify:artist:5Y2FS5YbGf7yRDumzD5nY3	Sofiya Nzau
 spotify:artist:2y3CQ2owoZWwbATm4rZMNn	Soft Lit
 spotify:artist:1LLxUwtDcZsj12ShYvdyhX	Soleil
 spotify:artist:1497VRGLDSi0Tb1sPill0K	Somna
+spotify:artist:39B7ChWwrWDs7zXlsu3MoP	Sonny Fodera
 spotify:artist:1qjGHQLiAiVK0jTJXXdheQ	Sophie Gold
 spotify:artist:6GMYJwaziB4ekv1Y6wCDWS	Soulja Boy
 spotify:artist:5mdTuNl23tON1WlsVbvD18	Sound Quelle
@@ -784,6 +792,7 @@ spotify:artist:6TmyW7nE5HAbg23fG7OOGJ	Tay Dizm
 spotify:artist:6VV62AggglF7eu115IunM6	Taye Kora
 spotify:artist:06HL4z0CvFAxyc27GXpf02	Taylor Swift
 spotify:artist:5Cj0xJrG2k8TPOJQ1vdAmZ	Tayna
+spotify:artist:33qOK5uJ8AR2xuQQAhHump	Teddy Swims
 spotify:artist:0fGcIStdT1OpFFhOC7Wp36	Teezo Touchdown
 spotify:artist:75nC6MXUalYZSOd7OfNkwq	Tensnake
 spotify:artist:6tzZM5hShBWNpjTnXsTusL	Tep Piseth
@@ -846,12 +855,14 @@ spotify:artist:73jlPRxT7z5xk29sMqFDjU	Tommee Profitt
 spotify:artist:0ghlgldX5Dd6720Q3qFyQB	TOMORROW X TOGETHER
 spotify:artist:0u6GtibW46tFX7koQ6uNJZ	Topic
 spotify:artist:4NHQUGzhtTLFvgF5SZesLK	Tove Lo
+spotify:artist:062FKhmCUFTCy99rlmp3Lz	Trackie Chan
 spotify:artist:6AQA8AHchvs0v84tGbetVR	Trap King
 spotify:artist:7o9Nl7K1Al6NNAHX6jn6iG	Travie McCoy
 spotify:artist:4exLIFE8sISLr28sqG1qNX	Travis Barker
 spotify:artist:6bWylzDlsTfR8khADRQJfd	Trevor Something
 spotify:artist:2iojnBLj0qIMiKPvVhLnsH	Trey Songz
 spotify:artist:5XfBH1AT964RDzmE8MZURI	Trisha Paytas
+spotify:artist:6UyRsPqWooGjDexC857b1T	Tristan Henry
 spotify:artist:521qvhdobR0GzhvU6TFw76	Tritonal
 spotify:artist:0ED9s4HNaTjWmNgujA1Mvu	Trooper Da Don
 spotify:artist:3WGpXCj9YhhfX11TToZcXP	Troye Sivan
