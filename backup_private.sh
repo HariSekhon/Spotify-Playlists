@@ -49,26 +49,6 @@ spotify_token
 
 git pull --no-edit
 
-if [ -n "$*" ]; then
-    "$bash_tools/spotify/spotify_backup.sh" "$@"
-    exit 0
-fi
-
-timestamp "Backing up list of Spotify private playlists to $srcdir/private/spotify/playlists.txt"
-tmp="$(mktemp)"
-"$bash_tools/spotify/spotify_playlists.sh" > "$tmp"
-mv -f "$tmp" "$SPOTIFY_BACKUP_DIR/spotify/playlists.txt"
-echo >&2
-
-timestamp "Stripping spotify playlist IDs from $SPOTIFY_BACKUP_DIR/spotify/playlists.txt => $SPOTIFY_BACKUP_DIR/playlists.txt"
-tmp="$(mktemp)"
-sed 's/^[^[:space:]]*[[:space:]]*//' "$SPOTIFY_BACKUP_DIR/spotify/playlists.txt" > "$tmp"
-mv -f "$tmp" "$SPOTIFY_BACKUP_DIR/playlists.txt"
-echo >&2
-
-# done in public level
-#"$srcdir/backup_artists_followed.sh"
-
 # stripping leading directories so I can use path autocompletion in shell but pass the playlist base filenames
 args=()
 for arg; do
