@@ -23,6 +23,7 @@ spotify:artist:2f6fW5uWhqbEDXDK6IGirN	Abraham Alexander
 spotify:artist:711MCceyCBcFnzjGY4Q7Un	AC/DC
 spotify:artist:4pnp4w9g30yLfVIAFnZMRd	ACRAZE
 spotify:artist:2loEsOijJ6XiGzWYFXMIRk	Adam Port
+spotify:artist:2qanRMyA5bNuTvz1dK45OP	ADÉLA
 spotify:artist:4dpARuHxo51G3z768sgnrY	Adele
 spotify:artist:266SmBZTt4zRzaKEANWbfQ	Adina Howard
 spotify:artist:07YivsJVCrmhhjzBcBtMGv	Adrian Quesada
@@ -32,6 +33,7 @@ spotify:artist:3DsHIME9CzyAdyLOnU7yr3	Afro King
 spotify:artist:0iQaClnw8ysyL24QKIeFuT	Afro Queen
 spotify:artist:6yhD1KjhLxIETFF7vIRf8B	Against The Current
 spotify:artist:2PJEagPIxaBugeMjIyKVXF	Aitch
+spotify:artist:2NEzfBokBIG9IsgcwPYDbn	Aladin
 spotify:artist:2Mbb4GLTxyA1cehXP48jqr	Alan Benn
 spotify:artist:7vk5e3vY1uw9plTHJAMwjN	Alan Walker
 spotify:artist:6ogn9necmbUdCppmNnGOdi	Alanis Morissette
@@ -123,6 +125,7 @@ spotify:artist:58lV9VcRSjABbAbfWS6skp	Bon Jovi
 spotify:artist:5spEJXLwD1sKUdC2bnOHPg	Bone Thugs-N-Harmony
 spotify:artist:27l1R4PuVMF6k5CxnjH8s5	BONIIL
 spotify:artist:3qXWWITvZcTD1M2QmXszJK	Brandon Chase
+spotify:artist:42zM1Af1Wgt8ftcda1sJxW	Brick & Lace
 spotify:artist:1Ffb6ejR6Fe5IamqA5oRUF	Bring Me The Horizon
 spotify:artist:6C0GDQqkaIX35GF3rTV1U1	Britt
 spotify:artist:0du5cEVh5yTK9QJze8zA0C	Bruno Mars
@@ -143,6 +146,7 @@ spotify:artist:3mPc8WGusz2XF3Tvs3AKCR	Carlie Hanson
 spotify:artist:0Wj6u7zMY2dOLkJGz62bEp	Carlprit
 spotify:artist:3zzOs4npAwsNSmwFYDzdHx	Carpetman
 spotify:artist:46QdfOq1JZVW4TPyBIESAx	Cavendish Music
+spotify:artist:42daDEQTdYaqtHG5sH5HMD	Celina Sharma
 spotify:artist:5H4yInM5zmHqpKIoMNAx4r	Central Cee
 spotify:artist:6vdMPayKk8YJxxeNP5oMCb	Chamillionaire
 spotify:artist:7GlBOeep6PqTfFi59PTUUN	Chappell Roan
@@ -162,6 +166,7 @@ spotify:artist:0hE6TKAV7j8kQSKaePY0aH	Chicane vs Natasha Bedingfield
 spotify:artist:73sIBHcqh3Z3NyqHKZ7FOL	Childish Gambino
 spotify:artist:1GVgZYVXollElCpn7FCHaV	CHINAH
 spotify:artist:1hvPdvTeY6McdTvN4DyKGe	Chlöe Howl
+spotify:artist:1WNmfSqydnt1FDJKg3l6lw	Chloe Qisha
 spotify:artist:7bXgB6jMjp9ATFy66eO08Z	Chris Brown
 spotify:artist:3IstlZaHyUP9SONpulb4SM	Chris Webby
 spotify:artist:7naAJDAh7AZnf18YYfQruM	Christian French
@@ -262,6 +267,7 @@ spotify:artist:2tUUqZeqBYInHt3aDp3a1B	Else
 spotify:artist:2iTUm1HTcazZpWGtCw5qAr	Elvis Drew
 spotify:artist:7sfgqEdoeBTjd8lQsPT3Cy	Emeli Sandé
 spotify:artist:51ferxocEKt0vjxzUsqyFX	Emily Makis
+spotify:artist:0sKY9AcBdiGx4FbFbQsXoX	EMIN
 spotify:artist:7dGJo4pcD2V6oG8kP0tJRR	Eminem
 spotify:artist:1qMJAm3nqZq6AsqeaAk2m1	emlyn
 spotify:artist:6lY6kOVMG0mR07JTzU33o5	Emma Peters
@@ -311,6 +317,7 @@ spotify:artist:3hteYQFiMFbJY7wS0xDymP	Gesaffelstein
 spotify:artist:5d7p9yDO6NSYQVbI9YNcHB	Gia Lily
 spotify:artist:2qIRCEFFjQDhlDqMA4CfiR	Giles Palmer
 spotify:artist:4fxd5Ee7UefO4CUXgwJ7IP	GIVĒON
+spotify:artist:2nm38smINjms1LtczR0Cei	Goodboys
 spotify:artist:3NCorVsEBFRYAMkhF0gwqR	Goodscandal
 spotify:artist:5905M0XGqGTCLrWK7GT6ZU	Grayson Voltaire
 spotify:artist:4lDBihdpMlOalxy1jkUbPl	Grey
@@ -325,6 +332,7 @@ spotify:artist:4Ui2kfOqGujY81UcPrb5KE	HAIM
 spotify:artist:5ofIlDx8lax1NOi2stXaTn	halocline
 spotify:artist:26VFTg2z8YR0cCuwLzESi2	Halsey
 spotify:artist:0JB4i9bhEANaZv1c3i3oYq	HALUNA
+spotify:artist:58LXBTOy629nyAjqX8iUTE	Harris J
 spotify:artist:0d4XXCeHXIfK7So8O9qHCC	Harry Matthew Tarlton
 spotify:artist:6KImCVD70vtIoJWnq6nGn3	Harry Styles
 spotify:artist:59MrYHVIGkhd5wgaWXl7qa	Harry T
@@ -345,6 +353,7 @@ spotify:artist:5PlfkPxwCpRRWQJBxCa0By	HUGEL
 spotify:artist:1dVbKkXIJKLV5EqnOQQDyo	Hugo Russo
 spotify:artist:5rebfYbZVIhbRVcRKWVOAh	HUNNY
 spotify:artist:1WbIoQfs6EWtrCbRoIR2UO	hurs
+spotify:artist:2o08sCWF5yyo2G4DCiT7T9	HVME
 spotify:artist:6cAFT78dfddDn95ddX27UB	Hysteria
 spotify:artist:2AfmfGFbe0A0WsTYm0SDTx	i-dle
 spotify:artist:3Mcii5XWf6E0lrY3Uky4cA	Ice Cube
@@ -371,6 +380,7 @@ spotify:artist:2CXzMsAsUYWJrMj0q8Cjr6	James Howland
 spotify:artist:2FsZnS8gQ8jG1HGnPYNlm9	Jamie N Commons
 spotify:artist:3Rsr4Z96O6U3lToOiV3zBh	Jamie T
 spotify:artist:6J7biCazzYhU3gM9j1wfid	Jamiroquai
+spotify:artist:1V5Ml4JegXVy4dMAJq7NMv	Jane Doll
 spotify:artist:30mSv454XUNAPOVtHYj4r1	Janet Grogan
 spotify:artist:5YI7PJwny5JsO7djczHwhP	Jarren Benton
 spotify:artist:3FfvYsEGaIb52QPXhg4DcH	Jason Aldean
@@ -399,6 +409,7 @@ spotify:artist:6ewQs1ljaLZO5WXegSeCef	Jon Murrill
 spotify:artist:1HBjj22wzbscIZ9sEb5dyf	Jonas Blue
 spotify:artist:7gOdHgIoIKoe4i9Tta6qdD	Jonas Brothers
 spotify:artist:1koTy008UTQlXfupIGp0q5	Jonathan Murrill
+spotify:artist:2ISiyx4DLCMAMBCvPesCoq	JONY
 spotify:artist:72E3jibe9NNSGWJL1n7BCZ	Joseph AMG Sporck
 spotify:artist:59QsJqN4AehAbfdYS156Ks	Josselin Bordat
 spotify:artist:5XMyhVhi5ZN2pi0Qwi1zXS	Joy Crookes
@@ -571,6 +582,7 @@ spotify:artist:5vYmBw71RC0kABACDCq4Zi	Minako Yoshida
 spotify:artist:5DwnPlijNCMYMFh40sQ4vX	Mindme
 spotify:artist:5T0j6On1EthT2QVNXh8vqc	Minelli
 spotify:artist:2wIVse2owClT7go1WT98tk	Missy Elliott
+spotify:artist:6L5bLEtpxwd0KOdOr3gtW4	MiyaGi & Endspiel
 spotify:artist:1yqxFtPHKcGcv6SXZNdyT9	MK
 spotify:artist:2Hil1oktsE7Wic4X5cBGK3	Mo Beats
 spotify:artist:3OsRAKCvk37zwYcnzRf5XF	Moby
@@ -580,6 +592,7 @@ spotify:artist:0zGM73sadbAOBLev02P8LO	Monica Naranjo
 spotify:artist:5nvWOyAkfNgVLKESq4fOj2	Montell Fish
 spotify:artist:7kKL0Z6mypwMkgCevMfuQ6	MØØNE
 spotify:artist:4oUHIQIBe0LHzYfvXNW4QM	Morgan Wallen
+spotify:artist:19HFRWmRCl27kTk6LeqAO8	MORTEN
 spotify:artist:0fDkyfYLo7rID6araFrbZd	Ms Triniti
 spotify:artist:0L3pZD184sZSC57ui9tqYN	MUSZETTE
 spotify:artist:64g59lHsc4g2jMFokrKDGW	My Darkest Days
@@ -678,6 +691,7 @@ spotify:artist:5JU3HFTSd9pnk4esi3sXd2	Rebel Rae
 spotify:artist:0L8ExT028jH3ddEcZwqJJ5	Red Hot Chili Peppers
 spotify:artist:1z4g3DjTBBZKhvAroFlhOM	Red Velvet
 spotify:artist:7LaEPzqOfzvbRCBTpzRkQv	Reed Wonder
+spotify:artist:2R1OELuSJzXjRm8lc8FjPC	Rem Digga
 spotify:artist:0Zd3Ua99fRCb3JSu0VDUgp	rem.y
 spotify:artist:06YQ6XwCdPUn8rAXV70gge	Republica
 spotify:artist:4OXcNLkUpz9NtuGSL2yED4	Ria Ritchie
@@ -729,6 +743,7 @@ spotify:artist:23ymPLjbtAMzTJS2qRtQ8Z	Sébastien Tellier
 spotify:artist:4uKYbUZCaUr0KfiuOuIpRB	Selectracks Song Catalog
 spotify:artist:0C8ZW7ezQVs4URX5aX7Kqx	Selena Gomez
 spotify:artist:6VX2R9L0O0d6qPvqGuIH7b	September
+spotify:artist:1Ulwacsns9Me7dz4OVwkiQ	SEREBRO
 spotify:artist:14BuH17x6leekCtY1XDHWD	Sergio Alejandro
 spotify:artist:0EmeFodog0BfCgMzAIvKQp	Shakira
 spotify:artist:4ZjmmLj3Ttct0ijSmCl2y9	Shanks Mansell
@@ -887,6 +902,7 @@ spotify:artist:2Nvaq4y2ygxIqfwXyz0HeH	VHS Collection
 spotify:artist:3K0AiEmdmty3fUpzHi3rSq	Vicky Lenzer
 spotify:artist:6glcVV5wCi1hU4nxqJItqd	VINCINT
 spotify:artist:4z8x1jIkUBEiVibHB6tFsz	Vindaloo Singh
+spotify:artist:1I8yEn0RSxacRvLxd8N56a	Vintage
 spotify:artist:67nwj3Y5sZQLl72VNUHEYE	Wale
 spotify:artist:4I3wOys29MwaCSSXGEeose	Walk on Water
 spotify:artist:2B4ZHz4QDWJTXPFPgO5peE	Warren G
