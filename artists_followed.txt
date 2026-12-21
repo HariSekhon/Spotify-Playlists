@@ -23,6 +23,7 @@ Abraham Alexander
 AC/DC
 ACRAZE
 Adam Port
+ADÉLA
 Adele
 Adina Howard
 Adrian Quesada
@@ -32,6 +33,7 @@ Afro King
 Afro Queen
 Against The Current
 Aitch
+Aladin
 Alan Benn
 Alan Walker
 Alanis Morissette
@@ -123,6 +125,7 @@ Bon Jovi
 Bone Thugs-N-Harmony
 BONIIL
 Brandon Chase
+Brick & Lace
 Bring Me The Horizon
 Britt
 Bruno Mars
@@ -143,6 +146,7 @@ Carlie Hanson
 Carlprit
 Carpetman
 Cavendish Music
+Celina Sharma
 Central Cee
 Chamillionaire
 Chappell Roan
@@ -162,6 +166,7 @@ Chicane vs Natasha Bedingfield
 Childish Gambino
 CHINAH
 Chlöe Howl
+Chloe Qisha
 Chris Brown
 Chris Webby
 Christian French
@@ -262,6 +267,7 @@ Else
 Elvis Drew
 Emeli Sandé
 Emily Makis
+EMIN
 Eminem
 emlyn
 Emma Peters
@@ -311,6 +317,7 @@ Gesaffelstein
 Gia Lily
 Giles Palmer
 GIVĒON
+Goodboys
 Goodscandal
 Grayson Voltaire
 Grey
@@ -325,6 +332,7 @@ HAIM
 halocline
 Halsey
 HALUNA
+Harris J
 Harry Matthew Tarlton
 Harry Styles
 Harry T
@@ -345,6 +353,7 @@ HUGEL
 Hugo Russo
 HUNNY
 hurs
+HVME
 Hysteria
 i-dle
 Ice Cube
@@ -371,6 +380,7 @@ James Howland
 Jamie N Commons
 Jamie T
 Jamiroquai
+Jane Doll
 Janet Grogan
 Jarren Benton
 Jason Aldean
@@ -399,6 +409,7 @@ Jon Murrill
 Jonas Blue
 Jonas Brothers
 Jonathan Murrill
+JONY
 Joseph AMG Sporck
 Josselin Bordat
 Joy Crookes
@@ -571,6 +582,7 @@ Minako Yoshida
 Mindme
 Minelli
 Missy Elliott
+MiyaGi & Endspiel
 MK
 Mo Beats
 Moby
@@ -580,6 +592,7 @@ Monica Naranjo
 Montell Fish
 MØØNE
 Morgan Wallen
+MORTEN
 Ms Triniti
 MUSZETTE
 My Darkest Days
@@ -678,6 +691,7 @@ Rebel Rae
 Red Hot Chili Peppers
 Red Velvet
 Reed Wonder
+Rem Digga
 rem.y
 Republica
 Ria Ritchie
@@ -729,6 +743,7 @@ Sébastien Tellier
 Selectracks Song Catalog
 Selena Gomez
 September
+SEREBRO
 Sergio Alejandro
 Shakira
 Shanks Mansell
@@ -887,6 +902,7 @@ VHS Collection
 Vicky Lenzer
 VINCINT
 Vindaloo Singh
+Vintage
 Wale
 Walk on Water
 Warren G
