@@ -14,6 +14,9 @@
 #  https://www.linkedin.com/in/HariSekhon
 #
 
+# used by git_push_parallel.sh to speed up the pushes to all 4 of my remotes
+export GIT_PUSH_ALL_PARALLEL=true
+
 export SPOTIFY_PRIVATE=1
 # messes up my ability to delete from private todo playlists from here
 # - set in backup.sh and backup_private.sh for better targeting
