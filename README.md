@@ -205,7 +205,7 @@ These first few are among my all time all genre favourite playlists:
 - [Orgvsm](https://open.spotify.com/playlist/4oXl7WSpYbwyzLjjcytay7)
 - [Bad Boy Gets Down 🍑 💦 😎](https://open.spotify.com/playlist/3UrLxZZZQkRPz9Q5bO8IWm) -
   for those late night bad boy journeys... hip-hop based
-- [Baditude - Bad Bitches with Attitude ❤️ 👩🏻‍🦰 👩🏼 👩🏻 😍 ❤️](https://open.spotify.com/playlist/4xJD1AYvO70JEGDpFPkz3v) -
+- [Baditude - Bad Bitches with Attitude 👩🏻‍🦰 👩🏼 👩🏻 😍](https://open.spotify.com/playlist/4xJD1AYvO70JEGDpFPkz3v) -
   you’d let her ruin your life because she’s hot… this is how we end up with beautiful babies
 - [Stripper Music 👩🏻‍🦰 👩🏼 👩🏻 🍑 💦](https://open.spotify.com/playlist/6EzBzGIma4FvgGv7lzXn2E) - Pop & Hip-Hop based - because who doesn't love a 304...
 - [These Hoes Ain’t Loyal 👩🏻‍🦰 👩🏼 👩🏻 🍑💦](https://open.spotify.com/playlist/3pOlSQjbf69WsUpdvRq7Qa) -
