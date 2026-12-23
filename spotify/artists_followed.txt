@@ -519,6 +519,7 @@ spotify:artist:0XZuiuoZkCu26CRkSHKhwA	M.I.R.K
 spotify:artist:1BH45DVSTeGBvcYXNCd67g	M.O.P.
 spotify:artist:63MQldklfxkjYDoUE4Tppz	M83
 spotify:artist:1MIVXf74SZHmTIp4V4paH4	Mabel
+spotify:artist:5VKufGMVAZ6fs111xYNKnU	MACAN
 spotify:artist:4pb4rqWSoGUgxm63xmJ8xc	Madeon
 spotify:artist:0NxhAEPOSeCg6vypFr7yjU	Madilyn Bailey
 spotify:artist:2kRfqPViCqYdSGhYSM9R0Q	Madison Beer
