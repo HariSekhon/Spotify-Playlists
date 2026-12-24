@@ -4,7 +4,7 @@
 #  Author: Hari Sekhon
 #  Date: 2026-02-10 01:44:12 -0300 (Tue, 10 Feb 2026)
 #
-#  https///github.com/HariSekhon/Spotify-playlists
+#  https://github.com/HariSekhon/Spotify-playlists
 #
 #  License: see accompanying Hari Sekhon LICENSE file
 #
