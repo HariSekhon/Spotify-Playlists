@@ -1,3 +1,4 @@
+spotify:artist:3vw4wtxW7yv7yJSDqkIuUz	АДЛИН
 spotify:artist:2jFyaaQp6323thW7lte56E	Нискуба
 spotify:artist:7c3gAe6FoeRhv2IDDWGSzj	Борищук
 spotify:artist:4MAin6oKi13n1jErkgme97	ダヴィド・ゲリンガス(チェロ)
@@ -461,6 +462,7 @@ spotify:artist:3RNrq3jvMZxD9ZyoOZbQOD	Korn
 spotify:artist:5squ8uM6fhMQY71t9xobJC	Kosheen
 spotify:artist:7keGfmQR4X5w0two1xKZ7d	Kungs
 spotify:artist:3ishWMiOKQ8C7iUViLsS6V	Kunta
+spotify:artist:3qyi2Tp4l3a5916kcd5Jzn	kvmly
 spotify:artist:3VuZZ1n0XGacnz96Ys8mrZ	KYANU
 spotify:artist:23fqKkggKUBHNkbKtXEls4	Kygo
 spotify:artist:4RVnAU35WRWra6OZ3CbbMA	Kylie Minogue
@@ -569,6 +571,7 @@ spotify:artist:74IYRdqa9EFKMMXUIjGyxM	Merve Özbey
 spotify:artist:1rCIEwPp5OnXW0ornlSsRl	Metric
 spotify:artist:6TIYQ3jFPwQSRmorSezPxX	mgk
 spotify:artist:0SwO7SWeDHJijQ3XNS7xEE	MGMT
+spotify:artist:7lC9GiVHVMSIGt7yCQS0U5	MIA BOYKA
 spotify:artist:0Z5pcmXDCKTrFWLnDChC37	Miami Horror
 spotify:artist:6YHEMoNPbcheiWS2haGzkn	Michael Bolton
 spotify:artist:3fMbdgg4jU18AjLCKBhRSm	Michael Jackson
@@ -582,6 +585,7 @@ spotify:artist:5YGY8feqx7naU7z4HrwZM6	Miley Cyrus
 spotify:artist:5vYmBw71RC0kABACDCq4Zi	Minako Yoshida
 spotify:artist:5DwnPlijNCMYMFh40sQ4vX	Mindme
 spotify:artist:5T0j6On1EthT2QVNXh8vqc	Minelli
+spotify:artist:5mTgQIO2p9dNiW1ehQiJyW	MIROLYBOVA
 spotify:artist:2wIVse2owClT7go1WT98tk	Missy Elliott
 spotify:artist:6L5bLEtpxwd0KOdOr3gtW4	MiyaGi & Endspiel
 spotify:artist:1yqxFtPHKcGcv6SXZNdyT9	MK
@@ -857,6 +861,7 @@ spotify:artist:2xiIXseIJcq3nG7C8fHeBj	Three Days Grace
 spotify:artist:3o0xJMKswwtXz2PhrRCHhJ	Thunder Jackson
 spotify:artist:2o5jDhtHVPhrJdv3cEQ99Z	Tiësto
 spotify:artist:5Y5TRrQiqgUO4S36tzjIRZ	Timbaland
+spotify:artist:1In0PMexWqo4kxldAhgGkC	timurgarmon
 spotify:artist:2uhEmRPgI5Ppg2T3o8VP31	Tina Cousins
 spotify:artist:0NIIxcxNHmOoyBx03SfTCD	Tinashe
 spotify:artist:0Tob4H0FLtEONHU1MjpUEp	Tinie Tempah
