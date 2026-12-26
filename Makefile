@@ -198,6 +198,9 @@ pullreset:
 
 .PHONY: push
 push: pull
+	if [ "`uname -s`" = Darwin ]; then \
+		$(BASH_TOOLS)/applescript/macnotify.sh Awaiting "Spotify Backup Push Review" "`date`" ; \
+	fi
 	"$(BASH_TOOLS)/git/git_review_push.sh" && \
 	cd private/ && \
 	"$(BASH_TOOLS)/git/git_review_push.sh"
