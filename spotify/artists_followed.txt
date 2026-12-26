@@ -1,3 +1,4 @@
+spotify:artist:3cPUmBsbDOwuEaKi4creAN	СДП
 spotify:artist:3vw4wtxW7yv7yJSDqkIuUz	АДЛИН
 spotify:artist:2jFyaaQp6323thW7lte56E	Нискуба
 spotify:artist:7c3gAe6FoeRhv2IDDWGSzj	Борищук
@@ -415,6 +416,7 @@ spotify:artist:72E3jibe9NNSGWJL1n7BCZ	Joseph AMG Sporck
 spotify:artist:59QsJqN4AehAbfdYS156Ks	Josselin Bordat
 spotify:artist:5XMyhVhi5ZN2pi0Qwi1zXS	Joy Crookes
 spotify:artist:24Cf1irKt7kcewb9OOkPum	Joyce Wrice
+spotify:artist:6bpSo1MGPY5evzX9tFBCIC	juggjuggin
 spotify:artist:5gCRApTajqwbnHHPbr2Fpi	Juicy J
 spotify:artist:0ZED1XzwlLHW4ZaG4lOT6m	Julia Michaels
 spotify:artist:4gZRt9wlRx1IsxT9glJdrc	Julia Stone
@@ -607,6 +609,7 @@ spotify:artist:5wPoxI5si3eJsYYwyXV4Wi	N.E.R.D
 spotify:artist:1C60viSZv6BoYtrnkZ44g5	Nadia Ali
 spotify:artist:4Gh8A1RTrjAlnz5pj4Y0WG	Nando Fortunato
 spotify:artist:20qISvAhX20dpIbOOzGK3q	Nas
+spotify:artist:5hS5MRLtfuSzP3QX7wpQlN	Natali
 spotify:artist:6wdvERzX4CUCOXu6hSS95x	Natalia Kills
 spotify:artist:6N1l2HIYtw3RhoJ2wzLYaB	Natalie Layne
 spotify:artist:2WxjxdeF7GGdcCK276qViY	Natalie Taylor
