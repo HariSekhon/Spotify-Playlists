@@ -13,7 +13,7 @@
 #  https://www.linkedin.com/in/HariSekhon
 #
 
-override BASH_TOOLS := $(shell test -d "$(PWD)/bash-tools" && echo "$(PWD)/../bash-tools" || echo "$(PWD)/bash-tools")
+override BASH_TOOLS := $(shell test -d "$(PWD)/../bash-tools" && echo "$(PWD)/../bash-tools" || echo "$(PWD)/bash-tools")
 
 $(info Using bash-tools: $(BASH_TOOLS))
 
@@ -64,9 +64,7 @@ backup: lazy-init
 	@# allow scripts to generate new tokens
 	#export SPOTIFY_ACCESS_TOKEN="$$(SPOTIFY_PRIVATE=1 ./bash-tools/spotify/spotify_api_token.sh)"
 	@$(BASH_TOOLS)/checks/check_internet.sh
-	if [ "`uname -s`" = Darwin ]; then \
-		$(BASH_TOOLS)/applescript/macnotify.sh Running "Spotify Backup" "`date`" ; \
-	fi
+	"$(BASH_TOOLS)/bin/desktop_notify.sh" Running "Spotify Backup" "`date`"
 	./backup.sh
 	@echo
 	@echo
@@ -81,10 +79,8 @@ backup: lazy-init
 	@echo
 	"$(BASH_TOOLS)/spotify/spotify_backup_playlist.sh" liked
 	@echo
-	if [ "`uname -s`" = Darwin ]; then \
-		$(BASH_TOOLS)/applescript/macnotify.sh "Completed - Spotify Playlist Downloads" "Spotify Backup" "`date`" ; \
-		@echo
-	fi
+	"$(BASH_TOOLS)/bin/desktop_notify.sh" Completed "Spotify Playlists Downloaded" "`date`"
+	@echo
 
 .PHONY: backups
 backups: backup
@@ -107,10 +103,8 @@ blacklists:
 
 .PHONY: commit
 commit: lazy-init
-	if [ "`uname -s`" = Darwin ]; then \
-		$(BASH_TOOLS)/applescript/macnotify.sh "Awaiting - Check Commits" "Spotify Backup" "`date`" ; \
-		@echo
-	fi
+	"$(BASH_TOOLS)/bin/desktop_notify.sh" "Awaiting - Check Commits" "Spotify Backup" "`date`"
+	@echo
 	./commit.sh
 
 .PHONY: decades
@@ -194,18 +188,17 @@ pullstash:
 
 .PHONY: pullreset
 pullreset:
-	git reset --hard && \
-	git pull --no-edit && \
+	git reset --hard
+	git pull --no-edit
+	@echo "Switching to private/"
 	pushd private/ && \
 	git reset --hard && \
 	git pull --no-edit
 
 .PHONY: push
 push: pull
-	if [ "`uname -s`" = Darwin ]; then \
-		$(BASH_TOOLS)/applescript/macnotify.sh Awaiting "Spotify Backup Push Review" "`date`" ; \
-	fi
-	"$(BASH_TOOLS)/git/git_review_push.sh" && \
+	"$(BASH_TOOLS)/bin/desktop_notify.sh" Awaiting "Spotify Backup Push Review" "`date`"
+	"$(BASH_TOOLS)/git/git_review_push.sh"
 	cd private/ && \
 	"$(BASH_TOOLS)/git/git_review_push.sh"
 
