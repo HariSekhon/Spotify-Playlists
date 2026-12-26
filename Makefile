@@ -81,9 +81,9 @@ backup: lazy-init
 	@echo
 	"$(BASH_TOOLS)/spotify/spotify_backup_playlist.sh" liked
 	@echo
-	@echo
 	if [ "`uname -s`" = Darwin ]; then \
-		$(BASH_TOOLS)/applescript/macnotify.sh "Completed - Check Commits" "Spotify Backup" "`date`" ; \
+		$(BASH_TOOLS)/applescript/macnotify.sh "Completed - Spotify Playlist Downloads" "Spotify Backup" "`date`" ; \
+		@echo
 	fi
 
 .PHONY: backups
@@ -107,6 +107,10 @@ blacklists:
 
 .PHONY: commit
 commit: lazy-init
+	if [ "`uname -s`" = Darwin ]; then \
+		$(BASH_TOOLS)/applescript/macnotify.sh "Awaiting - Check Commits" "Spotify Backup" "`date`" ; \
+	fi
+	@echo
 	./commit.sh
 
 .PHONY: decades
