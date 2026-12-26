@@ -109,8 +109,8 @@ blacklists:
 commit: lazy-init
 	if [ "`uname -s`" = Darwin ]; then \
 		$(BASH_TOOLS)/applescript/macnotify.sh "Awaiting - Check Commits" "Spotify Backup" "`date`" ; \
+		@echo
 	fi
-	@echo
 	./commit.sh
 
 .PHONY: decades
