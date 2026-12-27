@@ -2,6 +2,7 @@ spotify:artist:3cPUmBsbDOwuEaKi4creAN	СДП
 spotify:artist:3vw4wtxW7yv7yJSDqkIuUz	АДЛИН
 spotify:artist:2jFyaaQp6323thW7lte56E	Нискуба
 spotify:artist:7c3gAe6FoeRhv2IDDWGSzj	Борищук
+spotify:artist:3BRq3Gn5NQ08FKcQUilil9	Кот Балу
 spotify:artist:4MAin6oKi13n1jErkgme97	ダヴィド・ゲリンガス(チェロ)
 spotify:artist:6Ff53KvcvAj5U7Z1vojB5o	*NSYNC
 spotify:artist:2MDj296KJIfgWDNBtHzeFi	11:11 Music Group
@@ -35,6 +36,7 @@ spotify:artist:3DsHIME9CzyAdyLOnU7yr3	Afro King
 spotify:artist:0iQaClnw8ysyL24QKIeFuT	Afro Queen
 spotify:artist:6yhD1KjhLxIETFF7vIRf8B	Against The Current
 spotify:artist:2PJEagPIxaBugeMjIyKVXF	Aitch
+spotify:artist:0z4gvV4rjIZ9wHck67ucSV	Akon
 spotify:artist:2NEzfBokBIG9IsgcwPYDbn	Aladin
 spotify:artist:2Mbb4GLTxyA1cehXP48jqr	Alan Benn
 spotify:artist:7vk5e3vY1uw9plTHJAMwjN	Alan Walker
@@ -313,6 +315,7 @@ spotify:artist:1RyvyyTE3xzB2ZywiAwp0i	Future
 spotify:artist:02kJSzxNuaWGqwubyUba0Z	G-Eazy
 spotify:artist:6evKD5JWJON3qPBJtUEmtY	G-Unit
 spotify:artist:6S0GHTqz5sxK5f9HtLXn9q	Garbage
+spotify:artist:4ejYGKfyQlsSVCCqEbSeqo	GeeYou
 spotify:artist:2uaMjmR0IE0K3oKTQrNZVQ	Genevieve Stokes
 spotify:artist:5Jz6BO8BnsuARSdU6egltM	GeoM
 spotify:artist:3hteYQFiMFbJY7wS0xDymP	Gesaffelstein
@@ -431,6 +434,7 @@ spotify:artist:31TPClRtHm23RisEBtV3X7	Justin Timberlake
 spotify:artist:0bMt8SJlp0gFRUufzifS05	K.I.Z
 spotify:artist:5K4W6rqBFWDnAN6FQUkS6x	Kanye West
 spotify:artist:2lfOu2DjnvR4Xpolt3OPfv	Kara Marni
+spotify:artist:5P2rwRBgIN450RaJxdjYdA	Kardinal Offishall
 spotify:artist:0Fb9qTWnjsB90xH3zWr4oa	Kareen Lomax
 spotify:artist:1QOHbhVRpDoNtRkz79si6b	Karen Harding
 spotify:artist:0CtbEQRf5QgHb89JgCl95n	Karim Naas
@@ -686,6 +690,7 @@ spotify:artist:3xX9AovnIocwhUP0Npwxyy	Prong Praison
 spotify:artist:36E7oYfz3LLRto6l2WmDcD	Pulp
 spotify:artist:2WBJQGf1bT1kxuoqziH5g4	Purple Disco Machine
 spotify:artist:3MKCzCnpzw3TjUYs2v7vDA	Pyotr Ilyich Tchaikovsky
+spotify:artist:782x6ow7cusrnvfBSvfgfb	QB
 spotify:artist:1dfeR4HaWDbWqFHLkxsg1d	Queen
 spotify:artist:2mxe0TnaNL039ysAj51xPQ	R. Kelly
 spotify:artist:1z3xC9ml81L5vugg78Eegq	R.A.E
@@ -731,6 +736,7 @@ spotify:artist:2dS7p3BekMQYOvkFegudoh	Rupert Pope
 spotify:artist:1z7b1Pr1rSlvWRzsW3HOrS	Russ
 spotify:artist:4fbgLD2fbdRhL5bwUwPj4U	RUSSI
 spotify:artist:2WzaAvm2bBCf4pEhyuDgCY	Ruth B.
+spotify:artist:7gA8Yf9qX1FT8hMwaz64D9	SABINA
 spotify:artist:74KM79TiuVKeVCqs8QtB0B	Sabrina Carpenter
 spotify:artist:0mTfntDCCWRozUnyxpGf6E	Saigon
 spotify:artist:5S6hjAxgxjsLylsTtMIimO	Saliva
@@ -738,6 +744,7 @@ spotify:artist:66AE89GQTx88zLYhXn1wFK	Sam Martin
 spotify:artist:4adFas9qeZHT4IfR94Nrm5	Sam Shrieve
 spotify:artist:2wY79sveU1sp5g7SokKOiI	Sam Smith
 spotify:artist:6Jrxnp0JgqmeUX1veU591p	Santigold
+spotify:artist:2lWtzXiv5ho1HaBfZiNWQV	Santiz
 spotify:artist:2Sqr0DXoaYABbjBo9HaMkM	Sara Bareilles
 spotify:artist:7Lk9V7E1u5gqSHmtcKlOqH	Sara Kays
 spotify:artist:4f7KFRB6SjS8u68Sjw5cyL	Sarah Jane Norman
