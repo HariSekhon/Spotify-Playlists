@@ -1,8 +1,11 @@
 spotify:artist:3cPUmBsbDOwuEaKi4creAN	СДП
+spotify:artist:2eiThpX5zH6LFmqP2HY1hL	Дора
 spotify:artist:3vw4wtxW7yv7yJSDqkIuUz	АДЛИН
 spotify:artist:2jFyaaQp6323thW7lte56E	Нискуба
 spotify:artist:7c3gAe6FoeRhv2IDDWGSzj	Борищук
 spotify:artist:3BRq3Gn5NQ08FKcQUilil9	Кот Балу
+spotify:artist:2u3ZpvdeLOLg3mIvQg0jZh	Мэйби Бэйби
+spotify:artist:3jayBSUIK2eqnLCWfJoWwV	тёмный принц
 spotify:artist:4MAin6oKi13n1jErkgme97	ダヴィド・ゲリンガス(チェロ)
 spotify:artist:6Ff53KvcvAj5U7Z1vojB5o	*NSYNC
 spotify:artist:2MDj296KJIfgWDNBtHzeFi	11:11 Music Group
@@ -19,6 +22,7 @@ spotify:artist:4DFhHyjvGYa9wxdHUjtDkc	A Perfect Circle
 spotify:artist:7hOGhpa8RMSuDOWntGIAJt	A R I Z O N A
 spotify:artist:5Wg2b4Mp42gicxEeDNawf7	A7S
 spotify:artist:0Zo4tbJKj4xYiidcaYRtz1	AALLAR
+spotify:artist:5B5qmrbTFvA7TAxWruuwbo	Aarne
 spotify:artist:2t2XKfWKLXpFIjFwy1K8wx	Aaron Lewis
 spotify:artist:0LcJLqbBmaGUft1e9Mm8HV	ABBA
 spotify:artist:10gzBoINW3cLJfZUka8Zoe	Above & Beyond
@@ -80,6 +84,7 @@ spotify:artist:389bloxLfR23OWIaD9EV0c	Avivian
 spotify:artist:7M5pDtJpCdnftEQZtczYco	Ayesha Erotica
 spotify:artist:5ndkK3dpZLKtBklKjxNQwT	B.o.B
 spotify:artist:51d3rUlLuMh7EW09aMe7yj	B2K
+spotify:artist:6DAzBc6NiyLFSKZ8dmj4Rc	Baby Cute
 spotify:artist:4q3ewBCX7sLwd24euuV69X	Bad Bunny
 spotify:artist:0g7YfJuAQnXWMiFny5elRH	Baeza
 spotify:artist:5vbgY6zVUKz1haJv618QvC	Ballpoint
@@ -214,9 +219,11 @@ spotify:artist:6Ip8FS7vWT1uKkJSweANQK	Dave
 spotify:artist:1Cs0zKBU1kc0i8ypK3B9ai	David Guetta
 spotify:artist:6Dd3NScHWwnW6obMFbl1BH	Daya
 spotify:artist:1Z8ODXyhEBi3WynYw0Rya6	De La Soul
+spotify:artist:4k0dbhJImJWSJf9PsH7H3z	DEAD BLONDE
 spotify:artist:2CIMQHirSU0MQqyYHq0eOx	deadmau5
 spotify:artist:34h3uv9dVLZqv4chYpSXWw	Deagon
 spotify:artist:18jZvCsW1PJ4FDQ5gEXuKp	Debbie Gibson
+spotify:artist:6TQFxAWTvmfVjO2jR3kjlM	DecayingAnyways
 spotify:artist:0MR7IMVJ0cdWJBivbwRr4A	Deep Mage
 spotify:artist:5Ql34EV7kn3bq8LV5q8dYO	Deeplace
 spotify:artist:6Ghvu1VvMGScGpOUJBAHNH	Deftones
@@ -258,6 +265,7 @@ spotify:artist:6RMXpUWbuKQugWP1wVKNGt	Ebba
 spotify:artist:2b3RWJI4Fj8AzITCI5dKeX	Ebony Day
 spotify:artist:6SnMMbLQ4iS8WIyt3ksmCR	Echos
 spotify:artist:0YFbuIzBUfAK1FqcEvxnqQ	Edmofo
+spotify:artist:2KoLmBXwsgMkfAvoPBlPmb	Egor Kreed
 spotify:artist:31UKSWpSUyiReoTEb39vHb	Ekkah
 spotify:artist:5CkVLGKUJkIc1pmSk10QP4	Eli & Fur
 spotify:artist:6SbkdoreoUsexJVVmFAOFl	Elijah N
@@ -361,6 +369,7 @@ spotify:artist:1WbIoQfs6EWtrCbRoIR2UO	hurs
 spotify:artist:2o08sCWF5yyo2G4DCiT7T9	HVME
 spotify:artist:6cAFT78dfddDn95ddX27UB	Hysteria
 spotify:artist:2AfmfGFbe0A0WsTYm0SDTx	i-dle
+spotify:artist:3RBbPmeuOZUZK0xtR32fHy	I'm Geist
 spotify:artist:3Mcii5XWf6E0lrY3Uky4cA	Ice Cube
 spotify:artist:3LZZPxNDGDFVSIPqf4JuEf	Ice Spice
 spotify:artist:0eGh2jSWPBX5GuqIHoZJZG	ICE-T
@@ -385,6 +394,7 @@ spotify:artist:2CXzMsAsUYWJrMj0q8Cjr6	James Howland
 spotify:artist:2FsZnS8gQ8jG1HGnPYNlm9	Jamie N Commons
 spotify:artist:3Rsr4Z96O6U3lToOiV3zBh	Jamie T
 spotify:artist:6J7biCazzYhU3gM9j1wfid	Jamiroquai
+spotify:artist:30YnQZeJXfJblDJWVfGmCV	Jammabeats
 spotify:artist:1V5Ml4JegXVy4dMAJq7NMv	Jane Doll
 spotify:artist:30mSv454XUNAPOVtHYj4r1	Janet Grogan
 spotify:artist:5YI7PJwny5JsO7djczHwhP	Jarren Benton
@@ -507,6 +517,7 @@ spotify:artist:6BXnCNvWCmFRvlMazWAomB	Lloren
 spotify:artist:7ur9WUsgFMxnJAKojdVBeg	LLUISA
 spotify:artist:67FB4n52MgexGQIG8s0yUH	Lola Young
 spotify:artist:3Bd1cgCjtCI32PYvDC3ynO	London Grammar
+spotify:artist:4lxhEkTCPrbByAgMawsK2a	Loosescrew
 spotify:artist:163tK9Wjr9P9DmM0AVK7lm	Lorde
 spotify:artist:7KnaZr690xW0sCihF9Z8oP	lostprophets
 spotify:artist:5IHqlcCbQkyhWl0KmIwgeq	Louisa Johnson
@@ -531,6 +542,7 @@ spotify:artist:5VKufGMVAZ6fs111xYNKnU	MACAN
 spotify:artist:4pb4rqWSoGUgxm63xmJ8xc	Madeon
 spotify:artist:0NxhAEPOSeCg6vypFr7yjU	Madilyn Bailey
 spotify:artist:2kRfqPViCqYdSGhYSM9R0Q	Madison Beer
+spotify:artist:1Q5COYHgA7ch0y3HqCNgwt	madk1d
 spotify:artist:6tbjWDEIzxoDsBA1FuhfPW	Madonna
 spotify:artist:1BEUkE2CSUgHTLSBMZdnFB	Mae Muller
 spotify:artist:0uGk2czvcpWQA383Im6ajf	Maggie Lindemann
@@ -599,11 +611,13 @@ spotify:artist:2Hil1oktsE7Wic4X5cBGK3	Mo Beats
 spotify:artist:3OsRAKCvk37zwYcnzRf5XF	Moby
 spotify:artist:5zYJziKktyqWwmoAWXrShP	Modestep
 spotify:artist:60uPSVM3svOL8kZ3Wkb3Zw	Monet192
+spotify:artist:1e7mMw49py40qM4SMrPqza	Moneyevery
 spotify:artist:0zGM73sadbAOBLev02P8LO	Monica Naranjo
 spotify:artist:5nvWOyAkfNgVLKESq4fOj2	Montell Fish
 spotify:artist:7kKL0Z6mypwMkgCevMfuQ6	MØØNE
 spotify:artist:4oUHIQIBe0LHzYfvXNW4QM	Morgan Wallen
 spotify:artist:19HFRWmRCl27kTk6LeqAO8	MORTEN
+spotify:artist:1N7s9eahEe2ZNvMpSdSTw5	Moscow17
 spotify:artist:0fDkyfYLo7rID6araFrbZd	Ms Triniti
 spotify:artist:0L3pZD184sZSC57ui9tqYN	MUSZETTE
 spotify:artist:64g59lHsc4g2jMFokrKDGW	My Darkest Days
@@ -646,6 +660,7 @@ spotify:artist:2cWZOOzeOm4WmBJRnD5R7I	Normani
 spotify:artist:40NRiKuuhj1pgGYppptlBO	Not3s
 spotify:artist:2DaxqgrOhkeH0fpeiQq2f4	Oasis
 spotify:artist:4AKwRarlmsUlLjIwt38NLw	Ofenbach
+spotify:artist:1H1zBr7TXFwTwsHU5kX9gW	OG Buda
 spotify:artist:0NDElNqwGRCmsYIQFapp6K	Oliver
 spotify:artist:4BoRxUdrcgbbq1rxJvvhg9	Olivia Newton-John
 spotify:artist:1McMsnEElThX1knmY4oliG	Olivia Rodrigo
@@ -735,6 +750,7 @@ spotify:artist:26C0tsFDh3JyeoLWwPklai	Rumelis
 spotify:artist:2dS7p3BekMQYOvkFegudoh	Rupert Pope
 spotify:artist:1z7b1Pr1rSlvWRzsW3HOrS	Russ
 spotify:artist:4fbgLD2fbdRhL5bwUwPj4U	RUSSI
+spotify:artist:0AZ3VR0YbFcS0Kgei7L2QF	Russian Circles
 spotify:artist:2WzaAvm2bBCf4pEhyuDgCY	Ruth B.
 spotify:artist:7gA8Yf9qX1FT8hMwaz64D9	SABINA
 spotify:artist:74KM79TiuVKeVCqs8QtB0B	Sabrina Carpenter
@@ -886,6 +902,7 @@ spotify:artist:73jlPRxT7z5xk29sMqFDjU	Tommee Profitt
 spotify:artist:0ghlgldX5Dd6720Q3qFyQB	TOMORROW X TOGETHER
 spotify:artist:0u6GtibW46tFX7koQ6uNJZ	Topic
 spotify:artist:4NHQUGzhtTLFvgF5SZesLK	Tove Lo
+spotify:artist:2hTmpvdwhpNZryOkwTisRW	Toxi$
 spotify:artist:062FKhmCUFTCy99rlmp3Lz	Trackie Chan
 spotify:artist:6AQA8AHchvs0v84tGbetVR	Trap King
 spotify:artist:7o9Nl7K1Al6NNAHX6jn6iG	Travie McCoy
@@ -916,6 +933,7 @@ spotify:artist:1Fr6agZ6iSM5Ynn2k4C8sc	VÉRITÉ
 spotify:artist:3xIHOffeC188QWHIiCaLXr	Veronica Bravo
 spotify:artist:2Nvaq4y2ygxIqfwXyz0HeH	VHS Collection
 spotify:artist:3K0AiEmdmty3fUpzHi3rSq	Vicky Lenzer
+spotify:artist:4UsmVGTdKwCWC0B86P6N7L	VILLIAN
 spotify:artist:6glcVV5wCi1hU4nxqJItqd	VINCINT
 spotify:artist:4z8x1jIkUBEiVibHB6tFsz	Vindaloo Singh
 spotify:artist:1I8yEn0RSxacRvLxd8N56a	Vintage
