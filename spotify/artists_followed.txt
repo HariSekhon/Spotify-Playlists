@@ -4,8 +4,10 @@ spotify:artist:3vw4wtxW7yv7yJSDqkIuUz	АДЛИН
 spotify:artist:2jFyaaQp6323thW7lte56E	Нискуба
 spotify:artist:7c3gAe6FoeRhv2IDDWGSzj	Борищук
 spotify:artist:3BRq3Gn5NQ08FKcQUilil9	Кот Балу
+spotify:artist:5jA8GsN4qtk88Pc0pMWRWM	Білий Бо
 spotify:artist:2u3ZpvdeLOLg3mIvQg0jZh	Мэйби Бэйби
 spotify:artist:3jayBSUIK2eqnLCWfJoWwV	тёмный принц
+spotify:artist:0y4n8SgvVOPp74lxOCky84	Фабрика Зірок
 spotify:artist:4MAin6oKi13n1jErkgme97	ダヴィド・ゲリンガス(チェロ)
 spotify:artist:6Ff53KvcvAj5U7Z1vojB5o	*NSYNC
 spotify:artist:2MDj296KJIfgWDNBtHzeFi	11:11 Music Group
@@ -54,6 +56,8 @@ spotify:artist:2tbvDi9eXf9XXp06LupkED	Alice Deejay
 spotify:artist:64tNsm6TnZe2zpcMVMOoHL	Alice In Chains
 spotify:artist:6tZEMBPWeYyxYIKEubuJD3	Alice Nordstrom
 spotify:artist:3DiDSECUqqY1AuBP8qtaIa	Alicia Keys
+spotify:artist:2rC7t19zOtFIcJvmi6lH1i	Alina Pash
+spotify:artist:66cmOQpHj5e7BKZHOjweIV	ALISHA TI
 spotify:artist:11gWrKZMBsGQWmobv3oNfW	Alison Wonderland
 spotify:artist:2dsuoOdH05Dx4GxAoYscpT	All We Are
 spotify:artist:7tLZj7bBitwASeMgNlqWVC	Alosa
@@ -64,6 +68,7 @@ spotify:artist:2siHvYaxjaW5rKVRiIrMYH	Anastacia
 spotify:artist:7fEXIS5LgSLbCdzTePqe0V	Andi
 spotify:artist:6ilMFhADs7lJBJlfHVqhM4	Andy Powell
 spotify:artist:3QVolfxko2UyCOtexhVTli	Angèle
+spotify:artist:47hfAP8SB8d0MwUKKmxcIz	ANI
 spotify:artist:7FNnA9vBm6EKceENgCGRMb	Anitta
 spotify:artist:1zNqDE7qDGCsyzJwohVaoX	Anne-Marie
 spotify:artist:2DzRMyWgjuMbYvt5BLbpCo	Anthony Hamilton
@@ -249,6 +254,7 @@ spotify:artist:7usDVD6PDkEOCbHK7Elk7O	Doc Brown
 spotify:artist:5cj0lLjcoR7YOSnhnX0Po5	Doja Cat
 spotify:artist:6IOvhXyk5edbA2DVaeP9Up	Dorothy
 spotify:artist:2W8yFh0Ga6Yf3jiayVxwkE	Dove Cameron
+spotify:artist:3PI6jFJpFKYyrHmTw0yxo5	DOVI
 spotify:artist:6DPYiyq5kWVQS4RGwxzPC7	Dr. Dre
 spotify:artist:3TVXtAsR1Inumwj472S9r4	Drake
 spotify:artist:2U5JmM5bTJuARrzQYnDAKn	Dread MC
@@ -290,6 +296,7 @@ spotify:artist:0rvF6F5U1h83YBOoihd09b	EPPING
 spotify:artist:5sm0jQ1mq0dusiLtDJ2b4R	Eric Prydz
 spotify:artist:5T0MSzX9RC5NA6gAI6irSn	Estelle
 spotify:artist:0zanHkxN0P38oWegA8iSQA	Etta Bond
+spotify:artist:0wRGuF39WWxHeftv2TBNQT	Ex Habit
 spotify:artist:6Vh6UDWfu9PUSXSzAaB3CW	Example
 spotify:artist:6Q6wl4T5osps79OPDuLjNJ	Extreme Music
 spotify:artist:0YWxKQj2Go9CGHCp77UOyy	Fabolous
@@ -330,6 +337,7 @@ spotify:artist:3hteYQFiMFbJY7wS0xDymP	Gesaffelstein
 spotify:artist:5d7p9yDO6NSYQVbI9YNcHB	Gia Lily
 spotify:artist:2qIRCEFFjQDhlDqMA4CfiR	Giles Palmer
 spotify:artist:4fxd5Ee7UefO4CUXgwJ7IP	GIVĒON
+spotify:artist:4kvCU3MzggM2piZCqvxj0x	Go_A
 spotify:artist:2nm38smINjms1LtczR0Cei	Goodboys
 spotify:artist:3NCorVsEBFRYAMkhF0gwqR	Goodscandal
 spotify:artist:5905M0XGqGTCLrWK7GT6ZU	Grayson Voltaire
@@ -472,10 +480,12 @@ spotify:artist:4zxvC7CRGvggq9EWXOpwAo	Kiesza
 spotify:artist:5PN2aHIvLEM98XIorsPMhE	Kim Carnes
 spotify:artist:2qk9voo8llSGYcZ6xrBzKx	Kings of Leon
 spotify:artist:4HBMToZ4yMR07eiK9IxtjK	Klaypex
+spotify:artist:6rHWskJ6ifvI2GNvX1rjui	KLER
 spotify:artist:1ZVACPeq7ccGCoUXwtafUU	KNEECAP
 spotify:artist:2o9hRZ3xI27UQpHT61A4Mm	Kojo Funds
 spotify:artist:3RNrq3jvMZxD9ZyoOZbQOD	Korn
 spotify:artist:5squ8uM6fhMQY71t9xobJC	Kosheen
+spotify:artist:4hn6wAjApsXShY05vN6IRR	Krechet
 spotify:artist:7keGfmQR4X5w0two1xKZ7d	Kungs
 spotify:artist:3ishWMiOKQ8C7iUViLsS6V	Kunta
 spotify:artist:3qyi2Tp4l3a5916kcd5Jzn	kvmly
@@ -507,6 +517,7 @@ spotify:artist:5tth2a3v0sWwV1C7bApBdX	Lil' Kim
 spotify:artist:0zPYsKJQiunyg8KkmOFWDY	Lilli Köhler
 spotify:artist:13saZpZnCDWOI9D4IJhp1f	Lily Allen
 spotify:artist:165ZgPlLkK7bf5bDoFc6Sb	Limp Bizkit
+spotify:artist:0YxNJr7YsY95zd86zCjSYH	Lina Cooper
 spotify:artist:6XyY86QOPPrYVGvF9ch6wz	Linkin Park
 spotify:artist:5L1lO4eRHmJ7a0Q6csE5cT	LISA
 spotify:artist:3j4FHbC5zwmYGJ7r0ZgaMt	Lissie
@@ -523,6 +534,7 @@ spotify:artist:7KnaZr690xW0sCihF9Z8oP	lostprophets
 spotify:artist:5IHqlcCbQkyhWl0KmIwgeq	Louisa Johnson
 spotify:artist:6psCCMHymYfQy6VvYRr6cs	Loving Caliber
 spotify:artist:2vf1VrfMjSKCONwZk4Anix	Luca Perra
+spotify:artist:1KUqI3DLtlzpwt8iQGaJSg	Lucia Nicolas Dance
 spotify:artist:4ugGMtXC28CVR5hlYJy9wV	Luciana
 spotify:artist:76vO0RjFam5iW8mbtVsc4h	Lucy Deakin
 spotify:artist:3ipn9JLAPI5GUEo4y4jcoi	Ludacris
@@ -752,6 +764,7 @@ spotify:artist:1z7b1Pr1rSlvWRzsW3HOrS	Russ
 spotify:artist:4fbgLD2fbdRhL5bwUwPj4U	RUSSI
 spotify:artist:0AZ3VR0YbFcS0Kgei7L2QF	Russian Circles
 spotify:artist:2WzaAvm2bBCf4pEhyuDgCY	Ruth B.
+spotify:artist:4bI1b116KZGjJl5Dy7Lsjy	Sимптом
 spotify:artist:7gA8Yf9qX1FT8hMwaz64D9	SABINA
 spotify:artist:74KM79TiuVKeVCqs8QtB0B	Sabrina Carpenter
 spotify:artist:0mTfntDCCWRozUnyxpGf6E	Saigon
@@ -798,6 +811,7 @@ spotify:artist:7hJcb9fa4alzcOq3EaNPoG	Snoop Dogg
 spotify:artist:3rIZMv9rysU7JkLzEaC5Jp	Snow Patrol
 spotify:artist:6TsAG8Ve1icEC8ydeHm3C8	Snow Strippers
 spotify:artist:7bp2lSdh12wcA8LyB1srfJ	Sofia Carson
+spotify:artist:6r9br6s85EVRjX6bxTEjee	Sofia Kistruga
 spotify:artist:5Y2FS5YbGf7yRDumzD5nY3	Sofiya Nzau
 spotify:artist:2y3CQ2owoZWwbATm4rZMNn	Soft Lit
 spotify:artist:1LLxUwtDcZsj12ShYvdyhX	Soleil
@@ -840,6 +854,7 @@ spotify:artist:06HL4z0CvFAxyc27GXpf02	Taylor Swift
 spotify:artist:5Cj0xJrG2k8TPOJQ1vdAmZ	Tayna
 spotify:artist:33qOK5uJ8AR2xuQQAhHump	Teddy Swims
 spotify:artist:0fGcIStdT1OpFFhOC7Wp36	Teezo Touchdown
+spotify:artist:0NsfCpY90lSwTV8HdVvW1m	Tender Di
 spotify:artist:75nC6MXUalYZSOd7OfNkwq	Tensnake
 spotify:artist:6tzZM5hShBWNpjTnXsTusL	Tep Piseth
 spotify:artist:5JsdVATHNPE0XdMFMRoSuf	Texas
