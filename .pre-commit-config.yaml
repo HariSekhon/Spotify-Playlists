@@ -9,7 +9,7 @@
 #  License: see accompanying Hari Sekhon LICENSE file
 #
 #  If you're using my code you're welcome to connect with me on LinkedIn
-#  and optionally send me feedback to help steer this or other code I publish
+#  and optionally send me feedback
 #
 #  https://www.linkedin.com/in/HariSekhon
 #
@@ -18,35 +18,91 @@
 #                              P r e - C o m m i t
 # ============================================================================ #
 
+# Cost-to-Failure Optimization: I'm putting the checks that fail most often first with fail
+# fast to save both my time and battery life when committing out and about as I often do
+
 ---
 fail_fast: true
 #exclude: *.tmp$
 
+# accepts anything that can 'git clone'
+# can use a local git repo to develop your own hook repos interactively
 repos:
 
-    # will accept anything that 'git clone' understands
-    # this means you can set this to a local git repo to develop your own hook repos interactively
-  - repo: https://github.com/pre-commit/pre-commit-hooks
-    rev: v4.6.0
+  - repo: https://github.com/markdownlint/markdownlint
+    rev: v0.12.0
     hooks:
-      - id: check-yaml
-        files: \.(yml|yaml)$
-      # Common errors
+      - id: markdownlint
+        name: Markdownlint
+        description: Run markdownlint on your Markdown files
+        entry: mdl
+        args: [-s, .mdl.rb]
+        language: ruby
+        files: \.(md|mdown|markdown)$
+
+  - repo: https://github.com/shellcheck-py/shellcheck-py
+    rev: v0.12.0.1
+    hooks:
+      - id: shellcheck
+        args: [-x]
+
+  - repo: https://github.com/hadolint/hadolint
+    rev: v2.20.0
+    hooks:
+      - id: hadolint
+
+  - repo: https://github.com/rhysd/actionlint
+    rev: v1.7.12
+    hooks:
+      - id: actionlint
+
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v6.0.0
+    hooks:
+
       #- id: end-of-file-fixer  # ruins .gitignore Icon\r
+
       - id: trailing-whitespace
-        args: [--markdown-linebreak-ext=md]
+        args: ['--markdown-linebreak-ext=md,mdown,markdown']
+
+      # ============================================================================ #
+      # File formats
+
+      - id: check-yaml
+        args: [--multi]
+      # Common errors
+
+      - id: check-json
+      - id: check-toml
+      - id: check-xml
+      - id: check-ast
+
+      # Shell scripts
+      - id: check-executables-have-shebangs
+
       # Git style
       - id: check-added-large-files
       - id: check-merge-conflict
       - id: check-vcs-permalinks
+
       #- id: forbid-new-submodules
+
+      # ============================================================================ #
       # Cross platform
+
       - id: check-case-conflict
+      - id: check-illegal-windows-names
+
       - id: mixed-line-ending
         args: [--fix=lf]
+
+      # ============================================================================ #
       # Security
+
       - id: detect-aws-credentials
         args: ['--allow-missing-credentials']
+
+      - id: detect-private-key
 
   # rewrites python files with useless changes like changing single quotes to double quotes
   #- repo: https://github.com/psf/black
@@ -63,17 +119,3 @@ repos:
     rev: 5357e18
     hooks:
       - id: git-secrets
-        args: ['--no-index']
-        pass_filenames: true
-        stages: [pre-push]
-
-  - repo: https://github.com/markdownlint/markdownlint
-    rev: v0.12.0
-    hooks:
-      - id: markdownlint
-        name: Markdownlint
-        description: Run markdownlint on your Markdown files
-        entry: mdl
-        args: [-s, .mdl.rb]
-        language: ruby
-        files: \.(md|mdown|markdown)$
