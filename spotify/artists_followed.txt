@@ -530,6 +530,7 @@ spotify:artist:67FB4n52MgexGQIG8s0yUH	Lola Young
 spotify:artist:3Bd1cgCjtCI32PYvDC3ynO	London Grammar
 spotify:artist:4lxhEkTCPrbByAgMawsK2a	Loosescrew
 spotify:artist:163tK9Wjr9P9DmM0AVK7lm	Lorde
+spotify:artist:2p1qrqplOjr3mAS4MncxAs	Loren True
 spotify:artist:7KnaZr690xW0sCihF9Z8oP	lostprophets
 spotify:artist:5IHqlcCbQkyhWl0KmIwgeq	Louisa Johnson
 spotify:artist:6psCCMHymYfQy6VvYRr6cs	Loving Caliber
@@ -754,6 +755,7 @@ spotify:artist:1HT9k1ZSUL9IczSstOAgWJ	Roger Sanchez
 spotify:artist:3qwabfaWewpfli7hMNM3O8	Róisín Murphy
 spotify:artist:6kDXH8d9LugUAsHIozzDAI	Rosie Darling
 spotify:artist:2SHhfs4BiDxGQ3oxqf0UHY	Roxette
+spotify:artist:5KASJPzciCVHDkWP4QoH9g	Roxx-Lynze
 spotify:artist:2S5hlvw4CMtMGswFtfdK15	Royal Blood
 spotify:artist:54OEro9sWZ3mVfMdlz2CIt	Royal Deluxe
 spotify:artist:4WN5naL3ofxrVBgFpguzKo	Rudimental
