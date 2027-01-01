@@ -531,6 +531,7 @@ spotify:artist:3Bd1cgCjtCI32PYvDC3ynO	London Grammar
 spotify:artist:4lxhEkTCPrbByAgMawsK2a	Loosescrew
 spotify:artist:163tK9Wjr9P9DmM0AVK7lm	Lorde
 spotify:artist:2p1qrqplOjr3mAS4MncxAs	Loren True
+spotify:artist:157L8iTHgbdrKVxdQEXluh	Lost Sky
 spotify:artist:7KnaZr690xW0sCihF9Z8oP	lostprophets
 spotify:artist:5IHqlcCbQkyhWl0KmIwgeq	Louisa Johnson
 spotify:artist:6psCCMHymYfQy6VvYRr6cs	Loving Caliber
